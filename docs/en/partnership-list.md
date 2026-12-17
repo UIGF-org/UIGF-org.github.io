@@ -1,6 +1,7 @@
 ## Projects with UIGF v4.0+ Standard
 
 <RelativeProjectPanel>
+<!-- #region gacha -->
   <Pcd
     bg="/partnerships/TeyvatGuide/AppPreview.png"
     icon="/partnerships/TeyvatGuide/logo.png"
@@ -27,8 +28,7 @@
     icon="/partnerships/Snap.Hutao.Remastered/logo.png"
     repo="https://github.com/SnapHutaoRemasteringProject/Snap.Hutao.Remastered"
     site="https://snaphutaorp.org"
-    title="Snap.Hutao.
-    Remastered"
+    title="Snap.Hutao.Remastered"
     desc="Multifunctional Open-source 
     Genshin Impact Toolkit 🧰"
     import export>
@@ -147,7 +147,7 @@
   </Pcd>
   <Pcd
     bg="https://cdn.jamsg.cn/release/SRTools/Preview.webp"
-    icon="https://cdn.jamsg.cn/release/SRTools/Logo.webp"
+    icon="/partnerships/SRTools/logo.png"
     repo="https://github.com/JamXi233/SRTools/"
     site="https://srtools.jamsg.cn"
     title="SRTools"
@@ -163,7 +163,7 @@
   </Pcd>
   <Pcd
     bg="https://cdn.jamsg.cn/release/ZenlessTools/Preview.webp"
-    icon="https://cdn.jamsg.cn/release/ZenlessTools/Logo.webp"
+    icon="/partnerships/ZenlessTools/logo.webp"
     repo="https://github.com/JamXi233/ZenlessTools/"
     site="https://zentools.jamsg.cn"
     title="ZenlessTools"
@@ -209,7 +209,7 @@
   </Pcd>
   <Pcd
     bg="https://raw.githubusercontent.com/woicc/star-rail-tools/main/docs/image/cover.png"
-    icon="https://raw.githubusercontent.com/woicc/star-rail-tools/main/assets/srt.ico"
+    icon="/partnerships/StarRailTools/logo.ico"
     repo="https://github.com/woicc/star-rail-tools"
     title="StarRailTools"
     desc="Star Rail Gacha Statistics Tool"
@@ -324,7 +324,7 @@
   </Pcd>
   <Pcd
     bg="https://img.alicdn.com/imgextra/i3/1797064093/O1CN018VkZBw1g6dvTMaX9W_!!1797064093.png"
-    icon="https://s1.ax1x.com/2023/09/09/pP6xBef.png"
+    icon="/partnerships/genshin-wish-export/logo.png"
     repo="https://github.com/biuuu/genshin-wish-export"
     title="genshin wish export"
     desc="Easily export the Genshin Impact wish record"
@@ -338,14 +338,16 @@
       <Pcb label="UIGF v3.0" :games="['ys']" bg="white"></Pcb>
     </template>
   </Pcd>
+<!-- #endregion gacha -->
 </RelativeProjectPanel>
 
 ## Projects with UIAF Standard
 
 <RelativeProjectPanel>
+<!-- #region achievements -->
   <Pcd
     bg="https://file.xunkong.cc/static/repo/xunkong/YanfeiLawyer.webp"
-    icon="https://xunkong.cc/images/logo.640.webp"
+    icon="/partnerships/Xunkong/logo.webp"
     repo="https://github.com/xunkong/xunkong"
     site="https://xunkong.cc/"
     title="Xunkong"
@@ -360,7 +362,7 @@
   </Pcd>
   <Pcd
     bg="/partnerships/cocogoat.png"
-    icon="https://avatars.githubusercontent.com/u/82107463"
+    icon="/partnerships/cocogoat/logo.png"
     repo="https://github.com/yuehaiTeam/cocogoat"
     site="https://cocogoat.work/"
     title="椰羊 cocogoat"
@@ -376,7 +378,7 @@
     </template>
   </Pcd>
   <Pcd
-    icon="https://raw.githubusercontent.com/HolographicHat/Yae/master/YaeAchievement/res/icon.ico"
+    icon="/partnerships/Yae/logo.ico"
     repo="https://github.com/HolographicHat/Yae"
     title="Yae"
     desc="更快、更准的原神成就导出工具"
@@ -459,14 +461,16 @@
       <Pcb label="UIAF v1.1" :games="['ys']" bg="red"></Pcb>
     </template>
   </Pcd>
+<!-- #endregion achievements -->
 </RelativeProjectPanel>
 
 ## Projects with Deprecated Standards
 
 <RelativeProjectPanel>
+<!-- #region legacy -->
   <Pcd
     bg="https://file.xunkong.cc/static/repo/xunkong/YanfeiLawyer.webp"
-    icon="https://xunkong.cc/images/logo.640.webp"
+    icon="/partnerships/Xunkong/logo.webp"
     repo="https://github.com/xunkong/xunkong"
     site="https://xunkong.cc/"
     title="Xunkong"
@@ -481,7 +485,7 @@
   </Pcd>
   <Pcd
     bg="https://s1.ax1x.com/2023/09/09/pP6x1eK.png"
-    icon="https://s1.ax1x.com/2023/09/09/pP6xyFg.jpg"
+    icon="/partnerships/genshin-gacha/logo.jpg"
     repo="https://github.com/voderl/genshin-gacha-analyzer"
     site="https://genshin.voderl.cn/"
     title="genshin-gacha-analyzer"
@@ -493,7 +497,7 @@
   </Pcd>
   <Pcd
     bg="/partnerships/mukapp/preview.webp"
-    icon="https://img.alicdn.com/imgextra/i4/1797064093/O1CN01agfnd91g6dvMzibmE_!!1797064093.png"
+    icon="/partnerships/mukapp/logo.png"
     repo="https://github.com/MUKAPP/MGenshinTool"
     site="https://gtool.mukapp.top/"
     title="应急食品"
@@ -502,7 +506,7 @@
   </Pcd>
   <Pcd
     bg="/partnerships/teyvat-preview.png"
-    icon="https://img.alicdn.com/imgextra/i1/1797064093/O1CN01wVRiEq1g6dvGG2mmX_!!1797064093.png"
+    icon="/partnerships/YSHelper/logo.png"
     site="https://www.yshelper.com/index.php"
     title="YSHelper"
     desc="专注旅行者服务的微信小程序">
@@ -510,7 +514,7 @@
   </Pcd>
   <Pcd
     bg="https://img.alicdn.com/imgextra/i1/1797064093/O1CN01Or2BBf1g6dvUQwGP9_!!1797064093.png"
-    icon="https://s1.ax1x.com/2023/09/09/pP6xyFg.jpg"
+    icon="/partnerships/genshin-gacha/logo.jpg"
     repo="https://github.com/sunfkny/genshin-gacha-export"
     title="genshin-gacha-export"
     desc="原神抽卡记录导出"
@@ -533,7 +537,7 @@
   </Pcd>
   <Pcd
     bg="https://raw.githubusercontent.com/DancingSnow0517/StarRail-gacha/master/imgs/1.png"
-    icon="https://raw.githubusercontent.com/DancingSnow0517/StarRail-gacha/master/imgs/star_rail.png"
+    icon="/partnerships/StarRailGachaExporter/logo.png"
     repo="https://github.com/DancingSnow0517/StarRail-gacha"
     title="StarRail Gacha Exporter"
     desc="A Quick and Easy Honkai: Star Rail Gacha export tool"
@@ -544,7 +548,7 @@
   </Pcd>
   <Pcd
     bg="https://raw.githubusercontent.com/BoxCatTeam/SRCat/master/github-assets/images/3.png"
-    icon="https://raw.githubusercontent.com/BoxCatTeam/SRCat/master/github-assets/images/app_icon.png"
+    icon="/partnerships/SRCat/logo.png"
     repo="https://github.com/BoxCatTeam/SRCat"
     site="https://srcat.boxcat.org/"
     title="SRCat"
@@ -569,5 +573,6 @@
       <Pcb label="SRGF v1.0" :games="['sr']" bg="white"></Pcb>
     </template>
   </Pcd>
+<!-- #endregion legacy -->
 </RelativeProjectPanel>
 

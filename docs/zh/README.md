@@ -2,41 +2,28 @@
 home: true
 icon: home
 title: 首页
-heroImage: /uigf-logo128.png
-heroText: UIGF-org
-tagline: 统一标准化的原神数据格式
-actions:
-- text: 标准化文档
-  link: standards/
-  type: primary
-
-- text: API
-  link: api.html
-
-- text: 合作项目
-  link: partnership.html
-
-features:
-  - title: 统一可交换抽卡记录标准
-    icon: proposal
-    details: Uniformed Interchangeable GachaLog Format standard (UIGF)
-    link: standards/uigf.html
-
-  - title: 统一可交换成就标准
-    icon: proposal
-    details: Uniformed Interchangeable Achievement Format standard (UIAF)
-    link: standards/uiaf.html
-
+description: UIGF-org 为抽卡记录和成就制定开放的数据交换标准，帮助玩家在不同工具间迁移记录。
+heroText: ""
+tagline: ""
+heroStyle: "display: none"
 copyright: false
 footer: MIT Licensed | Copyright © 2021-present UIGF-org
 ---
 
-<!-- @include: partnership-list.md -->
+<UigfHome>
+<template #gacha>
 
-## 平台
+<!-- @include: partnership-list.md#gacha -->
 
-UIGF-Org 目前使用了以下软件厂商提供的服务
+</template>
+<template #achievements>
 
-<a href="https://www.netlify.com"> 
-    <img src="https://www.netlify.com/v3/img/components/netlify-light.svg" alt="Deploys by Netlify" />
-</a> &nbsp;
+<!-- @include: partnership-list.md#achievements -->
+
+</template>
+<template #legacy>
+
+<!-- @include: partnership-list.md#legacy -->
+
+</template>
+</UigfHome>
