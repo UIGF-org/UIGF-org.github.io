@@ -17,7 +17,7 @@ Including only importing feature reduces the interchangeability of user data, an
 :::
 
 ::: warning Deprecated Version
-This standard is deprecated. [UIGF v4.0](uigf-legacy-v3.0) is the successor.
+This standard is deprecated. [UIGF v4.0](./uigf-legacy-v4.0.md) is the successor.
 
 The latest UIGF 4.0 version inherits and merges the features of both UIGF 3.0 and [SRGF](./srgf.md) standards, plus additional support for Zenless Zone Zero gacha record data.
 

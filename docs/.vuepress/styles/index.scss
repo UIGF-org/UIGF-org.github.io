@@ -1,0 +1,50 @@
+// Preserve the site's typography across the Theme Hope upgrade.
+:root {
+  --vp-font:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans",
+    STHeiti, "Microsoft YaHei", SimSun, sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
+    "Segoe UI Symbol", "Noto Color Emoji";
+  --vp-font-heading: var(--vp-font);
+  --code-font-size: 0.875rem;
+}
+
+@media (min-width: 1440px) {
+  body {
+    font-size: 17px;
+  }
+}
+
+.DocSearch.DocSearch-Button {
+  box-sizing: border-box;
+  border-color: transparent;
+  border-radius: 40px;
+  background: var(--vp-c-control);
+
+  &:hover {
+    background: var(--vp-c-control-hover);
+  }
+}
+
+// Keep search accessible when the full navigation barely fits on tablets.
+@media (min-width: 720px) and (max-width: 767px) {
+  .vp-navbar-center:lang(en) .vp-icon {
+    display: none;
+  }
+}
+
+@media (max-width: 1079px) {
+  #docsearch-container {
+    min-width: 36px !important;
+  }
+
+  .DocSearch.DocSearch-Button {
+    width: 36px;
+    justify-content: center;
+    padding: 0;
+
+    .DocSearch-Button-Placeholder,
+    .DocSearch-Button-Keys {
+      display: none;
+    }
+  }
+}

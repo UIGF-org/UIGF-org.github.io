@@ -10,13 +10,13 @@ export default hopeTheme({
     url: "https://github.com/UIGF-org",
   },
 
-  iconAssets: ["https://at.alicdn.com/t/c/font_2410206_5vb9zlyghj.css"],
-
   logo: "/uigf-logo128.png",
 
   repo: "UIGF-org",
 
   repoDisplay: true,
+
+  docsRepo: "UIGF-org/UIGF-org.github.io",
 
   docsDir: "docs",
 
@@ -67,56 +67,20 @@ export default hopeTheme({
   },
 
   plugins: {
+    icon: {
+      assets: "https://at.alicdn.com/t/c/font_2410206_5vb9zlyghj.css",
+      prefix: "iconfont icon-",
+    },
+
     components: {
-      components: ["SiteInfo", "Badge", "FontIcon"],
+      components: ["SiteInfo", "Badge"],
     },
 
     docsearch: {
       appId: "8RHTTFZDBN",
       apiKey: "3ff93fd55e3600cff166ca199d6e05cd",
-      indexName: "uigf",
+      indices: ["uigf"],
       locales: {
-        "/zh/": {
-          placeholder: "搜索文档",
-          translations: {
-            button: {
-              buttonText: "搜索文档",
-              buttonAriaLabel: "搜索文档",
-            },
-            modal: {
-              searchBox: {
-                resetButtonTitle: "清除查询条件",
-                resetButtonAriaLabel: "清除查询条件",
-                cancelButtonText: "取消",
-                cancelButtonAriaLabel: "取消",
-              },
-              startScreen: {
-                recentSearchesTitle: "搜索历史",
-                noRecentSearchesText: "没有搜索历史",
-                saveRecentSearchButtonTitle: "保存至搜索历史",
-                removeRecentSearchButtonTitle: "从搜索历史中移除",
-                favoriteSearchesTitle: "收藏",
-                removeFavoriteSearchButtonTitle: "从收藏中移除",
-              },
-              errorScreen: {
-                titleText: "无法获取结果",
-                helpText: "你可能需要检查你的网络连接",
-              },
-              footer: {
-                selectText: "选择",
-                navigateText: "切换",
-                closeText: "关闭",
-                searchByText: "搜索提供者",
-              },
-              noResultsScreen: {
-                noResultsText: "无法找到相关结果",
-                suggestedQueryText: "你可以尝试查询",
-                reportMissingResultsText: "你认为该查询应该有结果？",
-                reportMissingResultsLinkText: "点击反馈",
-              },
-            },
-          },
-        },
         "/en/": {
           placeholder: "Search documents",
           translations: {
@@ -133,7 +97,7 @@ export default hopeTheme({
       defaultBehavior: "defaultLocale",
       autoLocale: true,
       localeConfig: {
-        "/en/": ["en-US", "en-UK", "en"],
+        "/en/": ["en-US", "en-GB", "en"],
         "/zh/": ["zh-CN", "zh-TW", "zh"],
       },
       switchLocale: "modal",

@@ -1,0 +1,7 @@
+allowBuilds:
+  # Use the prebuilt watcher binary supplied for each supported platform.
+  '@parcel/watcher': false
+
+overrides:
+  # Remove when Cheerio's selector dependencies support css-what 8.1+.
+  'css-what@6': 8.1.0

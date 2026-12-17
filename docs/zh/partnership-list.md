@@ -374,7 +374,6 @@
     </template>
   </Pcd>
   <Pcd
-    bg="https://raw.githubusercontent.com/Finchaos/yae-markdown-230119/main/images/4.png"
     icon="https://raw.githubusercontent.com/HolographicHat/Yae/master/YaeAchievement/res/icon.ico"
     repo="https://github.com/HolographicHat/Yae"
     title="Yae"

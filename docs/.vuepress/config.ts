@@ -25,6 +25,13 @@ export default defineUserConfig({
 
   theme,
 
+  extendsPage(page) {
+    // Submodule files cannot be edited in the website repository.
+    if (page.filePathRelative?.startsWith("zh/mihoyo-api-collection/")) {
+      page.frontmatter.editLink = false;
+    }
+  },
+
   shouldPrefetch: false,
 
   bundler: viteBundler({

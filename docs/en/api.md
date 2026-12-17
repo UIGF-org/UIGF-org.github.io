@@ -1,5 +1,6 @@
 ---
-headerDepth: 2
+toc:
+  levels: [2, 3]
 category: [API]
 icon: api
 head:

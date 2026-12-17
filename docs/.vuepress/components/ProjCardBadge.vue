@@ -43,7 +43,7 @@ function getBgColor(bgColor: PcbBgColor): string {
     case "orange":
       return "#d19a66";
     default:
-      return "var(--theme-color)";
+      return "var(--vp-c-accent)";
   }
 }
 

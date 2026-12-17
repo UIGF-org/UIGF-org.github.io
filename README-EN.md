@@ -9,14 +9,14 @@ This is the repository of UIGF-org website. You can always view its live version
 
 ### First Time Installation
 
-- Install [NodeJS 18](https://nodejs.org/en/download/)
-- Use [GitHub Desktop](https://desktop.github.com/) or Git command to clone this repository (`git clone`)
-- Run `npm install` in the root directory of the project
+- Install [Node.js 24](https://nodejs.org/en/download/) and [pnpm](https://pnpm.io/installation). Use the pnpm version specified in the `packageManager` field of `package.json`.
+- Clone the repository with `git clone --recurse-submodules`. For an existing checkout, run `git submodule update --init` from the project root to fetch the miHoYo API collection.
+- Run `pnpm install --frozen-lockfile` from the project root.
 
 ### Local Test
 
-- Run `npm run docs:dev` in the **root directory of the project**
-  - The document will run at `http://localhost:8080` by default
+- Run `pnpm docs:dev` from the project root. The default address is `http://localhost:8080`.
+- Run `pnpm docs:build` to build the static site in `dist/`.
 
 ## How to Add Your Project to Home Page
 

@@ -8,14 +8,14 @@
 
 ### 第一次安装
 
-- 安装 [NodeJS 18](https://nodejs.org/en/download/)
-- 使用 [GitHub Desktop](https://desktop.github.com/) 或者 Git 命令行来克隆本库 (`git clone`)
-- 在**项目根目录**运行 `npm install` 命令
+- 安装 [Node.js 24](https://nodejs.org/en/download/) 和 [pnpm](https://pnpm.io/installation)（版本见 `package.json` 的 `packageManager`）。
+- 使用 `git clone --recurse-submodules` 克隆仓库。已有本地仓库可在项目根目录运行 `git submodule update --init`，获取米哈游 API 合集。
+- 在项目根目录运行 `pnpm install --frozen-lockfile`。
 
 ### 本地测试
 
-- 在**项目根目录**运行 `npm run docs:dev` 命令
-  - 站点会默认运行在 `http://localhost:8080` 
+- 在项目根目录运行 `pnpm docs:dev` 启动本地站点，默认地址为 `http://localhost:8080`。
+- 运行 `pnpm docs:build` 构建静态站点，输出目录为 `dist/`。
 
 ## 如何在主页中添加你的项目
 

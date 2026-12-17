@@ -12,4 +12,4 @@ head:
 
 欢迎更多的开发者为该项目[更新内容](mihoyo-api-collection/CONTRIBUTING.md)。
 
-<AutoCatalog base="/zh/mihoyo-api-collection/" level="3" />
+<Catalog base="/zh/mihoyo-api-collection/" :level="3" />

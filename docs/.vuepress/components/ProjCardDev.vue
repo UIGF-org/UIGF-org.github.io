@@ -5,7 +5,11 @@
         <i class="iconfont icon-github" v-if="props.repo" @click="toRepo" :title="props.repo" />
         <i class="iconfont icon-link" v-if="props.site" @click="toSite" :title="props.site" />
       </div>
-      <img :src="props.bg" alt="background" />
+      <img v-if="props.bg && !previewFailed" :src="props.bg" alt="" @error="previewFailed = true" />
+      <div v-else class="proj-card-placeholder" aria-hidden="true">
+        <img :src="props.icon" alt="" />
+        {{ props.title }}
+      </div>
     </div>
     <div class="proj-card-content">
       <div class="proj-card-main">
@@ -36,11 +40,11 @@
   </div>
 </template>
 <script lang="ts" setup>
-import { computed, onMounted, ref } from "vue";
-import { useLocalStorage } from "@vueuse/core";
+import { ref } from "vue";
+import { usePageLang } from "vuepress/client";
 
 interface ProjCardDevProps {
-  bg: string;
+  bg?: string;
   icon: string;
   title: string;
   desc: string;
@@ -51,12 +55,8 @@ interface ProjCardDevProps {
 }
 
 const props = defineProps<ProjCardDevProps>();
-const lang = ref("zh-CN");
-
-onMounted(() => {
-  const path = window.location.pathname;
-  lang.value = path.startsWith("/zh/") ? "zh-CN" : "en-US";
-});
+const previewFailed = ref(false);
+const lang = usePageLang();
 
 function getImportTitle() {
   return lang.value === "zh-CN" ? "导入支持：" : "Supported Import:";
@@ -65,25 +65,6 @@ function getImportTitle() {
 function getExportTitle() {
   return lang.value === "zh-CN" ? "导出支持：" : "Supported Export:";
 }
-
-function isDarkTheme(): boolean | null {
-  const theme = useLocalStorage<"auto" | "dark" | "light">("vuepress-theme-hope-scheme", "auto");
-  if (theme.value === "auto" && typeof window === "undefined") return null;
-  return theme.value === "auto"
-    ? window.matchMedia("(prefers-color-scheme: dark)").matches
-    : theme.value === "dark";
-}
-
-const contentBg = computed(() => {
-  const theme = isDarkTheme();
-  if (theme === null) return "transparent";
-  return theme ? "#333333" : "#ffffff";
-});
-const shadowColor = computed(() => {
-  const theme = isDarkTheme();
-  if (theme === null) return "rgba(0,0,0,0.48)";
-  return theme ? "rgba(255,223,0,0.48)" : "#d9d9d9";
-});
 
 function toRepo() {
   window.open(props.repo, "_blank");
@@ -104,11 +85,16 @@ function toProj() {
   height: 100%;
   border-radius: 10px;
   overflow: hidden;
-  box-shadow: 0 0 8px v-bind(shadowColor);
+  box-shadow: 0 0 8px #d9d9d9;
   display: flex;
   flex-direction: column;
-  background: v-bind(contentBg);
+  background: #fff;
   margin-bottom: 1.2em;
+}
+
+[data-theme="dark"] .proj-card-dev {
+  background: #333;
+  box-shadow: 0 0 8px rgba(255, 223, 0, 0.48);
 }
 
 .proj-card-bg {
@@ -117,17 +103,35 @@ function toProj() {
   aspect-ratio: 2 / 1;
   overflow: hidden;
 
-  img {
+  > img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     transition: transform 0.3s linear;
   }
 
-  img:hover {
+  > img:hover {
     cursor: pointer;
     transform: scale(1.1);
     transition: transform 0.3s linear;
+  }
+}
+
+.proj-card-placeholder {
+  display: flex;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6em;
+  background: var(--vp-c-bg-alt);
+  font-size: 1.5em;
+  font-weight: bold;
+  overflow-wrap: anywhere;
+
+  img {
+    width: 2.5em;
+    height: 2.5em;
+    object-fit: contain;
   }
 }
 
@@ -150,7 +154,7 @@ function toProj() {
   }
 
   i:hover {
-    color: var(--theme-color);
+    color: var(--vp-c-accent);
   }
 }
 
@@ -172,6 +176,8 @@ function toProj() {
   img {
     width: 4em;
     height: 4em;
+    flex-shrink: 0;
+    object-fit: contain;
     border-radius: 8px;
     cursor: initial !important;
     pointer-events: none;
@@ -179,6 +185,8 @@ function toProj() {
 }
 
 .proj-card-info {
+  min-width: 0;
+  overflow-wrap: anywhere;
   height: 100%;
   display: flex;
   flex-direction: column;
