@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" fill="none">
+  <defs>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="7" r="1.1" fill="#4487cf" opacity=".45"/>
+    </pattern>
+    <radialGradient id="fade">
+      <stop offset=".5" stop-color="white"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="edge"><rect width="360" height="240" fill="url(#fade)"/></mask>
+    <linearGradient id="file" x2=".8" y2="1">
+      <stop stop-color="#378ff1"/><stop offset="1" stop-color="#0959bc"/>
+    </linearGradient>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="190%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#165697" flood-opacity=".16"/>
+    </filter>
+  </defs>
+  <rect width="360" height="240" fill="url(#dots)" mask="url(#edge)"/>
+  <g font-family="Segoe UI, sans-serif" font-weight="700" font-size="26">
+    <g transform="translate(54 37) rotate(-12 61 83)" filter="url(#shadow)">
+      <rect width="122" height="166" rx="14" fill="#f8fbff" stroke="#367fd1" stroke-width="1.7"/>
+      <path d="M22 27h36M22 40h74M22 53h51" stroke="#9ebfe7" stroke-width="5" stroke-linecap="round"/>
+      <path d="M34 70Q36 85 49 86Q36 88 34 102Q32 88 18 86Q32 85 34 70" fill="#2071cf"/>
+      <text x="18" y="143" fill="#0959bc">UIGF</text>
+    </g>
+    <g transform="translate(183 37) rotate(12 61 83)" filter="url(#shadow)">
+      <rect width="122" height="166" rx="14" fill="url(#file)"/>
+      <path d="M76 31l9 9 17-19" stroke="white" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M73 61h26M73 74h16" opacity=".55" stroke="white" stroke-width="5" stroke-linecap="round"/>
+      <text x="33" y="143" fill="white">UIAF</text>
+    </g>
+  </g>
+  <circle cx="180" cy="120" r="35" fill="white" stroke="#2a7adb" stroke-width="1.6" filter="url(#shadow)"/>
+  <path d="M164 113h32l-9-9M196 127h-32l9 9" stroke="#1263c0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
