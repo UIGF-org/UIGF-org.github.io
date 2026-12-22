@@ -442,104 +442,107 @@ tags:
     },
     "hk4e_ugc": {
       "type": "array",
-      "properties": {
-        "uid": {
-          "oneOf": [
-            {
-              "type": "string"
-            },
-            {
-              "type": "integer"
-            }
-          ],
-          "description": "UID"
-        },
-        "timezone": {
-          "type": "integer",
-          "description": "时区偏移，由米哈游 API 返回，若与服务器时区不同请注意 list 中 time 的转换"
-        },
-        "lang": {
-          "type": "string",
-          "description": "语言代码",
-          "enum": [
-            "de-de",
-            "en-us",
-            "es-es",
-            "fr-fr",
-            "id-id",
-            "it-it",
-            "ja-jp",
-            "ko-kr",
-            "pt-pt",
-            "ru-ru",
-            "th-th",
-            "tr-tr",
-            "vi-vn",
-            "zh-cn",
-            "zh-tw"
-          ]
-        },
-        "list": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "properties": {
-              "id": {
-                "type": "string",
-                "description": "记录内部 ID，米哈游 API 返回",
-                "maxLength": 19,
-                "minLength": 1,
-                "pattern": "^[0-9]+$"
+      "items": {
+        "type": "object",
+        "properties": {
+          "uid": {
+            "oneOf": [
+              {
+                "type": "string"
               },
-              "schedule_id": {
-                "type": "string",
-                "description": "卡池排期 ID，米哈游 API 返回",
-                "minLength": 1,
-                "pattern": "^[0-9]+$"
-              },
-              "item_type": {
-                "type": "string",
-                "description": "物品类型，米哈游 API 返回"
-              },
-              "item_id": {
-                "type": "string",
-                "description": "物品 ID，米哈游 API 返回",
-                "minLength": 1,
-                "pattern": "^[0-9]+$"
-              },
-              "item_name": {
-                "type": "string",
-                "description": "物品名称，米哈游 API 返回"
-              },
-              "rank_type": {
-                "type": "string",
-                "description": "物品等级，米哈游 API 返回",
-                "minLength": 1,
-                "pattern": "^[0-9]+$"
-              },
-              "time": {
-                "type": "string",
-                "description": "抽取物品时对应时区（timezone）下的当地时间",
-                "pattern": "^\\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2}:\\d{2}$"
-              },
-              "op_gacha_type": {
-                "type": "string",
-                "description": "卡池类型，米哈游 API 返回",
-                "enum": [
-                  "1000",
-                  "2000",
-                  "20011",
-                  "20012",
-                  "20021",
-                  "20022"
-                ]
+              {
+                "type": "integer"
               }
-            },
-            "required": ["id","schedule_id","item_type","item_id","item_name","rank_type","time","op_gacha_type"]
+            ],
+            "description": "UID"
+          },
+          "timezone": {
+            "type": "integer",
+            "description": "时区偏移，由米哈游 API 返回，若与服务器时区不同请注意 list 中 time 的转换"
+          },
+          "lang": {
+            "type": "string",
+            "description": "语言代码",
+            "enum": [
+              "de-de",
+              "en-us",
+              "es-es",
+              "fr-fr",
+              "id-id",
+              "it-it",
+              "ja-jp",
+              "ko-kr",
+              "pt-pt",
+              "ru-ru",
+              "th-th",
+              "tr-tr",
+              "vi-vn",
+              "zh-cn",
+              "zh-tw"
+            ]
+          },
+          "list": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "description": "记录内部 ID，米哈游 API 返回",
+                  "maxLength": 19,
+                  "minLength": 1,
+                  "pattern": "^[0-9]+$"
+                },
+                "schedule_id": {
+                  "type": "string",
+                  "description": "卡池排期 ID，米哈游 API 返回",
+                  "minLength": 1,
+                  "pattern": "^[0-9]+$"
+                },
+                "item_type": {
+                  "type": "string",
+                  "description": "物品类型，米哈游 API 返回"
+                },
+                "item_id": {
+                  "type": "string",
+                  "description": "物品 ID，米哈游 API 返回",
+                  "minLength": 1,
+                  "pattern": "^[0-9]+$"
+                },
+                "item_name": {
+                  "type": "string",
+                  "description": "物品名称，米哈游 API 返回"
+                },
+                "rank_type": {
+                  "type": "string",
+                  "description": "物品等级，米哈游 API 返回",
+                  "minLength": 1,
+                  "pattern": "^[0-9]+$"
+                },
+                "time": {
+                  "type": "string",
+                  "description": "抽取物品时对应时区（timezone）下的当地时间",
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2}:\\d{2}$"
+                },
+                "op_gacha_type": {
+                  "type": "string",
+                  "description": "卡池类型，米哈游 API 返回",
+                  "enum": [
+                    "1000",
+                    "2000",
+                    "20011",
+                    "20012",
+                    "20021",
+                    "20022"
+                  ]
+                }
+              },
+              "required": ["id","schedule_id","item_type","item_id","item_name","rank_type","time","op_gacha_type"]
+            }
           }
-        }
-      },
-      "required": ["uid", "timezone", "list"]
+        },
+        "required": ["uid", "timezone", "list"]
+      }
     }
   },
   "required": [
