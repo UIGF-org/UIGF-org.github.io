@@ -17,7 +17,7 @@
   "color": "orange",
   "support": {
     "UIGF": {
-      "4.2": { "ys": "both", "qx": "both" },
+      "4.2": { "ys": "both" },
       "4.1": { "ys": "import" },
       "4.0": { "ys": "import" },
       "3.0": { "ys": "import" },
