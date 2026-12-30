@@ -1,0 +1,187 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "UIGF 合作项目 / Partner app",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "info", "icon", "support"],
+  "anyOf": [
+    { "properties": { "repo": true }, "required": ["repo"] },
+    { "properties": { "website": true }, "required": ["website"] }
+  ],
+  "properties": {
+    "id": { "$ref": "#/definitions/id" },
+    "$schema": { "type": "string", "default": "./schema/project.json" },
+    "info": {
+      "description": "中英文名称和简介 / Localized app details",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["zh", "en"],
+      "properties": {
+        "zh": { "$ref": "#/definitions/info" },
+        "en": { "$ref": "#/definitions/info" }
+      }
+    },
+    "repo": {
+      "description": "代码仓库地址，和官网至少填一个 / Repository URL. Provide repo or website.",
+      "allOf": [{ "$ref": "#/definitions/url" }]
+    },
+    "website": {
+      "description": "官网地址，可按语言填写 / Website URL, shared or localized",
+      "oneOf": [
+        { "$ref": "#/definitions/url" },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["zh", "en"],
+          "properties": {
+            "zh": { "$ref": "#/definitions/url" },
+            "en": { "$ref": "#/definitions/url" }
+          }
+        }
+      ]
+    },
+    "icon": {
+      "description": "图标文件名或 URL / App icon filename or URL",
+      "examples": ["logo.png"],
+      "allOf": [{ "$ref": "#/definitions/image" }]
+    },
+    "preview": {
+      "description": "预览图文件名或 URL，可按语言填写 / Preview image, shared or localized",
+      "oneOf": [
+        { "$ref": "#/definitions/image" },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["zh", "en"],
+          "properties": {
+            "zh": { "$ref": "#/definitions/image" },
+            "en": { "$ref": "#/definitions/image" }
+          }
+        }
+      ]
+    },
+    "color": {
+      "description": "版本徽章颜色 / Version badge color",
+      "enum": ["blue", "green", "orange", "purple", "red", "white"],
+      "default": "blue"
+    },
+    "support": {
+      "description": "按标准、版本和游戏填写支持方向 / Support by standard, version and game",
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": false,
+      "properties": {
+        "UIGF": {
+          "description": "抽卡记录 / Gacha history",
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": false,
+          "properties": {
+            "4.2": { "$ref": "#/definitions/uigf42" },
+            "4.1": { "$ref": "#/definitions/uigf40" },
+            "4.0": { "$ref": "#/definitions/uigf40" },
+            "3.0": { "$ref": "#/definitions/genshin" },
+            "2.4": { "$ref": "#/definitions/genshin" },
+            "2.3": { "$ref": "#/definitions/genshin" },
+            "2.2": { "$ref": "#/definitions/genshin" },
+            "unknown": { "$ref": "#/definitions/genshin" }
+          }
+        },
+        "UIAF": {
+          "description": "原神成就 / Genshin Impact achievements",
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": false,
+          "properties": {
+            "1.1": { "$ref": "#/definitions/genshin" },
+            "1.0": { "$ref": "#/definitions/genshin" },
+            "unknown": { "$ref": "#/definitions/genshin" }
+          }
+        },
+        "SRGF": {
+          "description": "旧版星穹铁道跃迁记录 / Legacy Star Rail warp history",
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": false,
+          "properties": {
+            "1.0": { "$ref": "#/definitions/starRail" },
+            "unknown": { "$ref": "#/definitions/starRail" }
+          }
+        }
+      }
+    }
+  },
+  "definitions": {
+    "id": {
+      "description": "唯一标识，与资源目录名一致 / Stable ID matching the asset folder",
+      "type": "string",
+      "pattern": "^[\\p{L}\\p{N}_-][\\p{L}\\p{N}_.-]*$"
+    },
+    "info": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "desc"],
+      "properties": {
+        "name": { "type": "string", "pattern": "\\S", "description": "项目名称 / App name" },
+        "desc": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "项目简介 / Short description"
+        }
+      }
+    },
+    "url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https?://[^\\s/?#]+(?:[/?#]\\S*)?$"
+    },
+    "image": {
+      "type": "string",
+      "oneOf": [
+        { "$ref": "#/definitions/url" },
+        { "pattern": "^(?!\\.{1,2}$)[^\\s/:\\\\?#][^/:\\\\?#]*$" }
+      ]
+    },
+    "direction": {
+      "description": "both 双向 / import 仅导入 / export 仅导出 / unknown 历史资料未注明",
+      "enum": ["both", "import", "export", "unknown"]
+    },
+    "genshin": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ys"],
+      "properties": {
+        "ys": { "$ref": "#/definitions/direction" }
+      }
+    },
+    "starRail": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sr"],
+      "properties": {
+        "sr": { "$ref": "#/definitions/direction" }
+      }
+    },
+    "uigf40": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": false,
+      "properties": {
+        "ys": { "$ref": "#/definitions/direction" },
+        "sr": { "$ref": "#/definitions/direction" },
+        "zzz": { "$ref": "#/definitions/direction" }
+      }
+    },
+    "uigf42": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": false,
+      "properties": {
+        "ys": { "$ref": "#/definitions/direction" },
+        "qx": { "$ref": "#/definitions/direction" },
+        "sr": { "$ref": "#/definitions/direction" },
+        "zzz": { "$ref": "#/definitions/direction" }
+      }
+    }
+  }
+}

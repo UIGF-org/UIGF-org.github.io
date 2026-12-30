@@ -1,5 +1,6 @@
 {
   "id": "GachaRecordsExport",
+  "$schema": "./schema/project.json",
   "info": {
     "zh": {
       "name": "Gacha Records Export",

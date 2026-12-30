@@ -1,5 +1,6 @@
 {
   "id": "genshin-gacha-export",
+  "$schema": "./schema/project.json",
   "info": {
     "zh": {
       "name": "genshin-gacha-export",

@@ -21,13 +21,14 @@
 
 首页和合作项目页自动读取 [`partnerships/`](./partnerships) 下的项目 JSON。每个项目只需一个文件，中英文、多个标准和历史版本都写在一起。
 
-1. 在 `partnerships/` 新建以项目名命名的文件，例如 `SampleApp.json`。也可以参考 [TeyvatGuide.json](./partnerships/TeyvatGuide.json)。
+1. 在 `partnerships/` 新建以项目名命名的文件，例如 `SampleApp.json`。复制下方示例或 [TeyvatGuide.json](./partnerships/TeyvatGuide.json)，保留 `$schema`，即可在支持 JSON Schema 的编辑器中获得字段补全和校验提示。
 2. 第一项填写唯一且稳定的 `id`，建议与文件名（去掉 `.json`）相同。将图标和可选的预览图放在 `docs/.vuepress/public/partnerships/<id>/`，目录名与 `id` 大小写一致。
 3. 按实际支持情况填写 JSON，运行 `pnpm docs:dev` 检查中英文首页和合作项目页。提交 PR 时只需包含项目 JSON 和相关图片。
 
 ```json
 {
   "id": "SampleApp",
+  "$schema": "./schema/project.json",
   "info": {
     "zh": { "name": "示例工具", "desc": "管理原神抽卡记录和成就" },
     "en": { "name": "Sample App", "desc": "Manage Genshin Impact wishes and achievements" }
@@ -53,6 +54,8 @@
 - `support` 按标准、版本、游戏填写。版本号保留小数点，不带 `v`。游戏代码为 `ys`（原神）、`qx`（千星奇域，UIGF 4.2 起）、`sr`（崩坏：星穹铁道）、`zzz`（绝区零）。
 - `both` 表示支持导入和导出，`import` 和 `export` 分别表示仅导入、仅导出。不支持的游戏直接省略。历史资料缺失时可用 `unknown` 表示未知版本或方向。
 - 页面自动分类。支持 UIGF 4.0 及以上时，旧版 UIGF 和 SRGF 会合并到同一张抽卡卡片中。UIAF 单独展示。可选的 `color` 设置徽章颜色，默认为蓝色。
+
+用 VS Code 打开仓库根目录后，新文件会自动关联[项目 Schema](./partnerships/schema/project.json)。[排序 Schema](./partnerships/schema/order.json) 会检查同一分类内的重复 ID。运行 `pnpm docs:build` 还会检查项目 ID 是否唯一、排序表中的 ID 是否存在。
 
 新项目自动排在相应分类末尾，无需修改 [`order.json`](./partnerships/order.json)。调整展示顺序时，只需在 `gacha`（抽卡）、`achievement`（成就）或 `legacy`（旧版）数组中移动项目 `id`。同一项目可以在多个分类中独立排序。
 

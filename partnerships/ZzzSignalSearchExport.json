@@ -1,5 +1,6 @@
 {
   "id": "ZzzSignalSearchExport",
+  "$schema": "./schema/project.json",
   "info": {
     "zh": {
       "name": "绝区零调频记录导出工具",

@@ -1,5 +1,6 @@
 {
   "id": "TheLatteHelper",
+  "$schema": "./schema/project.json",
   "info": {
     "zh": {
       "name": "拿铁小助手",

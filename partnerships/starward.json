@@ -1,5 +1,6 @@
 {
   "id": "starward",
+  "$schema": "./schema/project.json",
   "info": {
     "zh": {
       "name": "Starward",

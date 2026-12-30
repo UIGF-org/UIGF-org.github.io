@@ -1,5 +1,6 @@
 {
   "id": "mukapp",
+  "$schema": "./schema/project.json",
   "info": {
     "zh": {
       "name": "应急食品",

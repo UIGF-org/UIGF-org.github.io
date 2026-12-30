@@ -1,5 +1,6 @@
 {
   "id": "PaimonsNotebook",
+  "$schema": "./schema/project.json",
   "info": {
     "zh": {
       "name": "派蒙笔记本",

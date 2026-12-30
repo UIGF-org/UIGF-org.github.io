@@ -1,5 +1,6 @@
 {
   "id": "GenshinWizard",
+  "$schema": "./schema/project.json",
   "info": {
     "zh": {
       "name": "Genshin Wizard",

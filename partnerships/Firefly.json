@@ -1,5 +1,6 @@
 {
   "id": "Firefly",
+  "$schema": "./schema/project.json",
   "info": {
     "zh": {
       "name": "流萤工具箱",

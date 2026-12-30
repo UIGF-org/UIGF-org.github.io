@@ -22,13 +22,14 @@ This is the repository of UIGF-org website. You can always view its live version
 
 The homepage and project directory automatically load app data from [`partnerships/`](./partnerships). Keep both languages, all standards and all supported versions in one file per app.
 
-1. Create a file named after your app, such as `partnerships/SampleApp.json`. See [TeyvatGuide.json](./partnerships/TeyvatGuide.json) for a full example.
+1. Create a file named after your app, such as `partnerships/SampleApp.json`. Copy the example below or [TeyvatGuide.json](./partnerships/TeyvatGuide.json). Keep `$schema` for completions and validation in editors that support JSON Schema.
 2. Start the file with a unique, stable `id`. The filename without `.json` is a good default. Put the icon and optional preview in `docs/.vuepress/public/partnerships/<id>/`, matching the capitalization of the `id`.
 3. Fill in the JSON and run `pnpm docs:dev` to check both languages on the homepage and in the project directory. Include only your JSON and images in the PR.
 
 ```json
 {
   "id": "SampleApp",
+  "$schema": "./schema/project.json",
   "info": {
     "zh": { "name": "示例工具", "desc": "管理原神抽卡记录和成就" },
     "en": { "name": "Sample App", "desc": "Manage Genshin Impact wishes and achievements" }
@@ -54,6 +55,8 @@ The homepage and project directory automatically load app data from [`partnershi
 - Group `support` by standard, version and game. Keep the decimal point and omit the `v` prefix. Game codes are `ys` (Genshin Impact), `qx` (Miliastra Wonderland, from UIGF 4.2), `sr` (Honkai: Star Rail) and `zzz` (Zenless Zone Zero).
 - Use `both` for import and export, `import` for import only and `export` for export only. Omit unsupported games. Use `unknown` only for missing versions or directions in historical records.
 - The site assigns categories automatically. For apps supporting UIGF 4.0 or later, older UIGF and SRGF versions appear on the same gacha card. UIAF gets a separate card. The optional `color` sets the badge color and defaults to blue.
+
+When you open the repository root in VS Code, new files automatically use the [project schema](./partnerships/schema/project.json). The [order schema](./partnerships/schema/order.json) flags duplicate IDs within each category. Run `pnpm docs:build` to also check that project IDs are unique across files and every ID in the order file exists.
 
 New apps appear at the end of their categories without changes to [`order.json`](./partnerships/order.json). To reorder apps, move their IDs within the `gacha`, `achievement` or `legacy` array. Each category has its own order.
 

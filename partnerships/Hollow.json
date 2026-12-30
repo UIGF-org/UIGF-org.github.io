@@ -1,5 +1,6 @@
 {
   "id": "Hollow",
+  "$schema": "./schema/project.json",
   "info": {
     "zh": {
       "name": "Hollow",

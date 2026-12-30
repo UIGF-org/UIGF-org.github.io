@@ -1,5 +1,6 @@
 {
   "id": "Yae",
+  "$schema": "./schema/project.json",
   "info": {
     "zh": {
       "name": "Yae",

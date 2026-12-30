@@ -1,5 +1,6 @@
 {
   "id": "genshin-wish-export",
+  "$schema": "./schema/project.json",
   "info": {
     "zh": {
       "name": "genshin wish export",

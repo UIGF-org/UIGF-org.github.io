@@ -1,5 +1,6 @@
 {
   "id": "starwo",
+  "$schema": "./schema/project.json",
   "info": {
     "zh": {
       "name": "星穹铁道跃迁观测工具",

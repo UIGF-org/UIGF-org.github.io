@@ -1,5 +1,6 @@
 {
   "id": "YSHelper",
+  "$schema": "./schema/project.json",
   "info": {
     "zh": {
       "name": "提瓦特小助手 (YSHelper)",

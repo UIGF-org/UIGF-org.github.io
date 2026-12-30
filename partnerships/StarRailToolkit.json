@@ -1,5 +1,6 @@
 {
   "id": "StarRailToolkit",
+  "$schema": "./schema/project.json",
   "info": {
     "zh": {
       "name": "《崩坏：星穹铁道》工具箱",

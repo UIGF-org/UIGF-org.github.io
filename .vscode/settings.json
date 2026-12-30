@@ -1,0 +1,12 @@
+{
+  "json.schemas": [
+    {
+      "fileMatch": ["/partnerships/*.json", "!/partnerships/order.json"],
+      "url": "./partnerships/schema/project.json"
+    },
+    {
+      "fileMatch": ["/partnerships/order.json"],
+      "url": "./partnerships/schema/order.json"
+    }
+  ]
+}
