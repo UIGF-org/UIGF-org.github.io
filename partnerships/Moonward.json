@@ -1,0 +1,29 @@
+{
+  "id": "Moonward",
+  "info": {
+    "zh": {
+      "name": "Moonward",
+      "desc": "基于 Starward 的米哈游 PC 启动器"
+    },
+    "en": {
+      "name": "Moonward",
+      "desc": "A miHoYo PC launcher based on Starward"
+    }
+  },
+  "repo": "https://github.com/TurmoilZoom/Moonward",
+  "website": "https://turmoilzoom.github.io/Moonward/",
+  "icon": "logo.ico",
+  "preview": "AppPreview.jpg",
+  "color": "blue",
+  "support": {
+    "UIGF": {
+      "4.2": { "ys": "both", "qx": "both", "sr": "both", "zzz": "both" },
+      "4.1": { "ys": "both", "sr": "both", "zzz": "both" },
+      "4.0": { "ys": "both", "sr": "both", "zzz": "both" },
+      "3.0": { "ys": "both" }
+    },
+    "SRGF": {
+      "1.0": { "sr": "both" }
+    }
+  }
+}

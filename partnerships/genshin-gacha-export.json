@@ -1,0 +1,22 @@
+{
+  "id": "genshin-gacha-export",
+  "info": {
+    "zh": {
+      "name": "genshin-gacha-export",
+      "desc": "原神抽卡记录导出"
+    },
+    "en": {
+      "name": "genshin-gacha-export",
+      "desc": "原神抽卡记录导出"
+    }
+  },
+  "repo": "https://github.com/sunfkny/genshin-gacha-export",
+  "icon": "logo.jpg",
+  "preview": "https://img.alicdn.com/imgextra/i1/1797064093/O1CN01Or2BBf1g6dvUQwGP9_!!1797064093.png",
+  "color": "blue",
+  "support": {
+    "UIGF": {
+      "2.2": { "ys": "export" }
+    }
+  }
+}

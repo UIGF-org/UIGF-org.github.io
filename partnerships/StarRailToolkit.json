@@ -1,0 +1,25 @@
+{
+  "id": "StarRailToolkit",
+  "info": {
+    "zh": {
+      "name": "《崩坏：星穹铁道》工具箱",
+      "desc": "全平台支持的星铁工具箱"
+    },
+    "en": {
+      "name": "Honkai: Star Rail Toolkit",
+      "desc": "HSR Toolbox with cross-platform compatibility."
+    }
+  },
+  "repo": "https://github.com/LittleNyima/honkai-starrail-toolkit",
+  "icon": "logo.jpg",
+  "preview": "preview.png",
+  "color": "purple",
+  "support": {
+    "UIGF": {
+      "4.0": { "sr": "both" }
+    },
+    "SRGF": {
+      "1.0": { "sr": "both" }
+    }
+  }
+}

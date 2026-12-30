@@ -1,0 +1,23 @@
+{
+  "id": "ZenlessTools",
+  "info": {
+    "zh": {
+      "name": "绝区零工具箱",
+      "desc": "给绳匠们最好用的工具箱"
+    },
+    "en": {
+      "name": "ZenlessTools",
+      "desc": "The Best Toolbox for Proxies"
+    }
+  },
+  "repo": "https://github.com/JamXi233/ZenlessTools/",
+  "website": "https://zentools.jamsg.cn",
+  "icon": "logo.webp",
+  "preview": "https://cdn.jamsg.cn/release/ZenlessTools/Preview.webp",
+  "color": "orange",
+  "support": {
+    "UIGF": {
+      "4.0": { "zzz": "both" }
+    }
+  }
+}

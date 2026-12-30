@@ -1,23 +1,19 @@
 <script setup lang="ts">
 import { computed, ref } from "vue";
-import { mergeProjects, type Project, type Support } from "./homeProjects";
+import { getProjects, type Project, type Support } from "./projects";
 
-const props = defineProps<{
-  zh: boolean;
-  gacha: Project[];
-  achievements: Project[];
-  legacy: Project[];
-}>();
+const props = defineProps<{ zh: boolean }>();
 const category = ref(0);
-const groups = computed(() => [
-  {
-    name: props.zh ? "全部" : "All",
-    items: mergeProjects([...props.gacha, ...props.achievements, ...props.legacy]),
-  },
-  { name: props.zh ? "抽卡记录" : "Gacha history", items: props.gacha },
-  { name: props.zh ? "原神成就" : "Achievements", items: props.achievements },
-  { name: props.zh ? "旧版标准" : "Legacy", items: props.legacy },
-]);
+const groups = computed(() => {
+  const { zh } = props;
+  const projects = getProjects(zh ? "zh" : "en");
+  return [
+    { name: zh ? "全部" : "All", items: projects.all },
+    { name: zh ? "抽卡记录" : "Gacha history", items: projects.gacha },
+    { name: zh ? "原神成就" : "Achievements", items: projects.achievement },
+    { name: zh ? "旧版标准" : "Legacy", items: projects.legacy },
+  ];
+});
 const visible = computed(() =>
   groups.value[category.value].items.map((project) => ({
     ...project,
@@ -41,20 +37,19 @@ function games(ids: string[]) {
 
 function summary(project: Project) {
   const versions = [...project.imports, ...project.exports, ...project.unspecified];
-  const latest = new Map<string, string>();
-  for (const { label } of versions) {
-    const [standard] = label.split(" ");
-    const previous = latest.get(standard);
-    if (!previous || label.localeCompare(previous, "en", { numeric: true }) > 0)
-      latest.set(standard, label);
+  const latest = new Map<string, Support>();
+  for (const item of versions) {
+    const previous = latest.get(item.standard);
+    if (!previous || item.version.localeCompare(previous.version, "en", { numeric: true }) > 0)
+      latest.set(item.standard, item);
   }
   // Show current standards first. Older formats remain in the expanded details.
-  const labels = [...latest.values()].filter(
-    (label) =>
-      project.legacy ||
-      label.startsWith("UIAF") ||
-      Number.parseInt(label.replace("UIGF v", ""), 10) >= 4,
-  );
+  const labels = [...latest.values()]
+    .filter(
+      ({ standard, version }) =>
+        project.legacy || standard === "UIAF" || (standard === "UIGF" && parseInt(version) >= 4),
+    )
+    .map(({ label }) => label);
   const shown = (item: Support) => labels.includes(item.label);
   const ids = versions.filter(shown).flatMap((v) => v.games);
   const imports = project.imports.some(shown);
@@ -128,7 +123,7 @@ function groupVersions(list: Support[]) {
       </button>
     </div>
     <div :key="category" class="rows">
-      <details v-for="project in visible" :key="project.repo || project.site || project.title">
+      <details v-for="project in visible" :key="project.id">
         <summary>
           <span class="icon" aria-hidden="true"
             >{{ project.title.slice(0, 1) }}

@@ -1,0 +1,26 @@
+{
+  "id": "NekoGame",
+  "info": {
+    "zh": {
+      "name": "Neko Game",
+      "desc": "原神崩铁绝区零抽卡记录分析，游戏时长记录工具"
+    },
+    "en": {
+      "name": "Neko Game",
+      "desc": "Duration Records, Genshin Impact、ZZZ and Honkai: Star Rail Gacha Record Analysis Tool"
+    }
+  },
+  "repo": "https://github.com/Summer-Neko/NekoGame",
+  "icon": "logo.png",
+  "preview": "preview.png",
+  "color": "purple",
+  "support": {
+    "UIGF": {
+      "4.0": { "ys": "both", "sr": "both", "zzz": "both" },
+      "3.0": { "ys": "import" }
+    },
+    "SRGF": {
+      "1.0": { "sr": "import" }
+    }
+  }
+}

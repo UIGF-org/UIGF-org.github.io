@@ -1,0 +1,25 @@
+{
+  "id": "ZzzSignalSearchExport",
+  "info": {
+    "zh": {
+      "name": "绝区零调频记录导出工具",
+      "desc": "一个简洁的管理绝区零调频记录的工具"
+    },
+    "en": {
+      "name": "Zenless Zone Zero Signal Search History Exporter",
+      "desc": "A simple tool to manage your signal search history in Zenless Zone Zero"
+    }
+  },
+  "repo": "https://github.com/earthjasonlin/zzz-signal-search-export",
+  "icon": "logo.jpeg",
+  "preview": {
+    "zh": "preview_cn.png",
+    "en": "preview_en.png"
+  },
+  "color": "white",
+  "support": {
+    "UIGF": {
+      "4.0": { "zzz": "both" }
+    }
+  }
+}

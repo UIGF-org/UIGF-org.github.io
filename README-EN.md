@@ -18,36 +18,43 @@ This is the repository of UIGF-org website. You can always view its live version
 - Run `pnpm docs:dev` from the project root. The default address is `http://localhost:8080`.
 - Run `pnpm docs:build` to build the static site in `dist/`.
 
-## How to Add Your Project to Home Page
+## How to Add a Partner App
 
-1. Clone the repository
+The homepage and project directory automatically load app data from [`partnerships/`](./partnerships). Keep both languages, all standards and all supported versions in one file per app.
 
-2. In both `docs/en/` and `docs/zh/` folder, find `partnership-list.md`
+1. Create a file named after your app, such as `partnerships/SampleApp.json`. See [TeyvatGuide.json](./partnerships/TeyvatGuide.json) for a full example.
+2. Start the file with a unique, stable `id`. The filename without `.json` is a good default. Put the icon and optional preview in `docs/.vuepress/public/partnerships/<id>/`, matching the capitalization of the `id`.
+3. Fill in the JSON and run `pnpm docs:dev` to check both languages on the homepage and in the project directory. Include only your JSON and images in the PR.
 
-3. Add a `Pcd` entry between the matching `#region` and `#endregion` comments. Use `gacha` for UIGF, `achievements` for UIAF and `legacy` for deprecated standards. The homepage shows all projects by default and groups entries with the same repository or website URL.
+```json
+{
+  "id": "SampleApp",
+  "info": {
+    "zh": { "name": "示例工具", "desc": "管理原神抽卡记录和成就" },
+    "en": { "name": "Sample App", "desc": "Manage Genshin Impact wishes and achievements" }
+  },
+  "repo": "https://github.com/example/SampleApp",
+  "website": "https://example.com",
+  "icon": "logo.png",
+  "preview": "preview.webp",
+  "support": {
+    "UIGF": {
+      "4.2": { "ys": "both", "qx": "both" },
+      "4.1": { "ys": "import" }
+    },
+    "UIAF": {
+      "1.1": { "ys": "both" }
+    }
+  }
+}
+```
 
-   For example, an app that imports and exports Genshin Impact records using UIGF v4.2 would use the following entry. Match the version and games to your app. A trailing underscore marks an unsupported game.
+- Provide a `name` and `desc` under both `info.zh` and `info.en`. Include at least one of `repo` and `website`.
+- Use filenames or full HTTPS URLs for `icon` and `preview`. You can localize `website` and `preview`, for example `"preview": { "zh": "zh.webp", "en": "en.webp" }`.
+- Group `support` by standard, version and game. Keep the decimal point and omit the `v` prefix. Game codes are `ys` (Genshin Impact), `qx` (Miliastra Wonderland, from UIGF 4.2), `sr` (Honkai: Star Rail) and `zzz` (Zenless Zone Zero).
+- Use `both` for import and export, `import` for import only and `export` for export only. Omit unsupported games. Use `unknown` only for missing versions or directions in historical records.
+- The site assigns categories automatically. For apps supporting UIGF 4.0 or later, older UIGF and SRGF versions appear on the same gacha card. UIAF gets a separate card. The optional `color` sets the badge color and defaults to blue.
 
-   ```html
-   <Pcd title="" desc="" icon="" site="" repo="" bg="" import export>
-     <template #import>
-       <Pcb label="UIGF v4.2" :games="['ys', 'qx_', 'sr_', 'zzz_']" bg="blue"></Pcb>
-     </template>
-     <template #export>
-       <Pcb label="UIGF v4.2" :games="['ys', 'qx_', 'sr_', 'zzz_']" bg="blue"></Pcb>
-     </template>
-   </Pcd>
-   ```
+New apps appear at the end of their categories without changes to [`order.json`](./partnerships/order.json). To reorder apps, move their IDs within the `gacha`, `achievement` or `legacy` array. Each category has its own order.
 
-   - Field explanation
-     - **`title`**: Name of your project
-     - **`desc`**: Introduction of your project
-     - **`icon`**: URL of your project logo/icon image
-     - **`site`**: Home page URL of your project
-     - **`repo`**: Repository URL of your project
-     - **`bg`** on `Pcd`: Screenshot or banner image URL of your project
-   - You can create a folder with your project name in `docs/.vuepress/public/partnerships`, and upload your project-related image assets. If the asset you create is `docs/.vuepress/public/partnerships/sample-project/logo.png`, then its URL path can be written as `https://uigf.org/partnerships/sample-project/logo.png` or `/partnerships/sample-project/logo.png`
-
-4. Save your change; make your Pull Request to the main breach
-
-   - Please include one sample output Json file of your project in the PR comment area
+Before requesting certification, verify that your app can import valid files containing only required fields and export valid files. Attach a redacted sample export to your PR comment. You can check it with [UIGF-SchemaVerify](https://schema.uigf.org).

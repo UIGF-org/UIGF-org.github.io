@@ -1,0 +1,32 @@
+{
+  "id": "HoyoBuddy",
+  "info": {
+    "zh": {
+      "name": "Hoyo Buddy",
+      "desc": "一个为 Hoyoverse 游戏玩家量身订做的 Discord 机器人, 功能丰富、易于使用且设计精美"
+    },
+    "en": {
+      "name": "Hoyo Buddy",
+      "desc": "A feature rich, easy to use, and beautifully designed Discord bot made for Hoyoverse gamers"
+    }
+  },
+  "repo": "https://github.com/seriaati/hoyo-buddy",
+  "website": {
+    "zh": "https://hb.seria.moe/index-zh-tw.html",
+    "en": "https://hb.seria.moe/"
+  },
+  "icon": "icon.png",
+  "preview": {
+    "zh": "zh-bg.png",
+    "en": "bg.png"
+  },
+  "color": "blue",
+  "support": {
+    "UIGF": {
+      "4.0": { "ys": "both", "sr": "both", "zzz": "both" }
+    },
+    "SRGF": {
+      "1.0": { "sr": "import" }
+    }
+  }
+}

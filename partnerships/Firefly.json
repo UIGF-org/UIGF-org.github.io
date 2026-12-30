@@ -1,0 +1,25 @@
+{
+  "id": "Firefly",
+  "info": {
+    "zh": {
+      "name": "流萤工具箱",
+      "desc": "《崩坏：星穹铁道》工具集"
+    },
+    "en": {
+      "name": "Firefly",
+      "desc": "Honkai: Star Rail Tools"
+    }
+  },
+  "repo": "https://github.com/Natrium0521/Firefly",
+  "icon": "logo.png",
+  "preview": "preview.png",
+  "color": "purple",
+  "support": {
+    "UIGF": {
+      "4.0": { "sr": "both" }
+    },
+    "SRGF": {
+      "1.0": { "sr": "both" }
+    }
+  }
+}

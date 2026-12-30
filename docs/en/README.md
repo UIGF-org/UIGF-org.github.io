@@ -10,20 +10,4 @@ copyright: false
 footer: MIT Licensed | Copyright © 2021-present UIGF-org
 ---
 
-<UigfHome>
-<template #gacha>
-
-<!-- @include: partnership-list.md#gacha -->
-
-</template>
-<template #achievements>
-
-<!-- @include: partnership-list.md#achievements -->
-
-</template>
-<template #legacy>
-
-<!-- @include: partnership-list.md#legacy -->
-
-</template>
-</UigfHome>
+<UigfHome />

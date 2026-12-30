@@ -1,0 +1,22 @@
+{
+  "id": "YSHelper",
+  "info": {
+    "zh": {
+      "name": "提瓦特小助手 (YSHelper)",
+      "desc": "专注旅行者服务的微信小程序"
+    },
+    "en": {
+      "name": "YSHelper",
+      "desc": "专注旅行者服务的微信小程序"
+    }
+  },
+  "website": "https://www.yshelper.com/index.php",
+  "icon": "logo.png",
+  "preview": "preview.png",
+  "color": "green",
+  "support": {
+    "UIGF": {
+      "unknown": { "ys": "unknown" }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "cocogoat",
+  "info": {
+    "zh": {
+      "name": "椰羊 cocogoat",
+      "desc": "A toolbox for Genshin Impact 100% running in browser."
+    },
+    "en": {
+      "name": "椰羊 cocogoat",
+      "desc": "A toolbox for Genshin Impact 100% running in browser."
+    }
+  },
+  "repo": "https://github.com/yuehaiTeam/cocogoat",
+  "website": "https://cocogoat.work/",
+  "icon": "logo.png",
+  "preview": "preview.png",
+  "color": "blue",
+  "support": {
+    "UIAF": {
+      "1.1": { "ys": "both" },
+      "1.0": { "ys": "both" }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "PaimonsNotebook",
+  "info": {
+    "zh": {
+      "name": "派蒙笔记本",
+      "desc": "安卓平台下的原神工具"
+    },
+    "en": {
+      "name": "PaimonsNotebook",
+      "desc": "Android-platform game tool for Genshin Impact"
+    }
+  },
+  "repo": "https://github.com/QooLianyi/PaimonsNotebook",
+  "icon": "logo.webp",
+  "preview": "preview.webp",
+  "color": "green",
+  "support": {
+    "UIGF": {
+      "4.0": { "ys": "both" },
+      "3.0": { "ys": "both" }
+    },
+    "UIAF": {
+      "1.1": { "ys": "both" }
+    }
+  }
+}

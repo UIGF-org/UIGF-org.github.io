@@ -1,0 +1,26 @@
+{
+  "id": "SRTools",
+  "info": {
+    "zh": {
+      "name": "星轨工具箱",
+      "desc": "被增强后的崩铁启动器"
+    },
+    "en": {
+      "name": "SRTools",
+      "desc": "Enhanced Honkai: Star Rail Launcher"
+    }
+  },
+  "repo": "https://github.com/JamXi233/SRTools/",
+  "website": "https://srtools.jamsg.cn",
+  "icon": "logo.png",
+  "preview": "https://cdn.jamsg.cn/release/SRTools/Preview.webp",
+  "color": "purple",
+  "support": {
+    "UIGF": {
+      "4.0": { "sr": "both" }
+    },
+    "SRGF": {
+      "1.0": { "sr": "import" }
+    }
+  }
+}

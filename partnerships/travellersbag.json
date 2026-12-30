@@ -1,0 +1,26 @@
+{
+  "id": "travellersbag",
+  "info": {
+    "zh": {
+      "name": "旅者行囊",
+      "desc": "专为现代macOS设计的《原神》工具箱"
+    },
+    "en": {
+      "name": "TravellersBag",
+      "desc": "TravellersBag is a tool set software with content from Genshin Impact and designed for modern macOS"
+    }
+  },
+  "repo": "https://github.com/DreamedWorker/TravellersBag",
+  "website": "https://bluedream.icu/TravellersBag",
+  "icon": "projIcon.png",
+  "preview": "projBg.png",
+  "color": "orange",
+  "support": {
+    "UIGF": {
+      "4.0": { "ys": "both" }
+    },
+    "UIAF": {
+      "1.1": { "ys": "both" }
+    }
+  }
+}
