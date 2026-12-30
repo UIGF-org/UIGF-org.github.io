@@ -403,6 +403,17 @@
      <Pcb label="UIAF v1.1" :games="['ys']" bg="orange"></Pcb>
    </template>
  </Pcd>
+  <Pcd
+    bg="/partnerships/Aaru/preview.png"
+    icon="/partnerships/Aaru/logo.png"
+    repo="https://github.com/JiveOff/aaru"
+    title="Aaru"
+    desc="适用于 Windows 的非官方《原神》工具：祈愿记录与保底、实时 DPS、游戏内悬浮窗"
+    export>
+    <template #export>
+      <Pcb label="UIAF v1.1" :games="['ys']" bg="orange"></Pcb>
+    </template>
+  </Pcd>
 <!-- #endregion achievements -->
 </RelativeProjectPanel>
 

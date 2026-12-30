@@ -403,6 +403,17 @@
      <Pcb label="UIAF v1.1" :games="['ys']" bg="orange"></Pcb>
    </template>
  </Pcd>
+  <Pcd
+    bg="/partnerships/Aaru/preview.png"
+    icon="/partnerships/Aaru/logo.png"
+    repo="https://github.com/JiveOff/aaru"
+    title="Aaru"
+    desc="An unofficial Genshin Impact companion for Windows: wish history and pity, live DPS, in-game overlay"
+    export>
+    <template #export>
+      <Pcb label="UIAF v1.1" :games="['ys']" bg="orange"></Pcb>
+    </template>
+  </Pcd>
 <!-- #endregion achievements -->
 </RelativeProjectPanel>
 
