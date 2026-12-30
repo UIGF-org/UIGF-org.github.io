@@ -39,11 +39,11 @@
   "preview": "preview.webp",
   "support": {
     "UIGF": {
-      "4.2": { "ys": "both", "qx": "both" },
-      "4.1": { "ys": "import" }
+      "4.2": { "genshin": "both", "miliastra": "both" },
+      "4.1": { "genshin": "import" }
     },
     "UIAF": {
-      "1.1": { "ys": "both" }
+      "1.1": { "genshin": "both" }
     }
   }
 }
@@ -51,7 +51,7 @@
 
 - `info.zh` 和 `info.en` 分别填写项目名称 `name` 与简介 `desc`。仓库 `repo` 和官网 `website` 至少填一个。
 - `icon` 和 `preview` 可写图片文件名或完整 HTTPS 地址。官网和预览图可按语言区分，例如 `"preview": { "zh": "zh.webp", "en": "en.webp" }`。
-- `support` 按标准、版本、游戏填写。版本号保留小数点，不带 `v`。游戏代码为 `ys`（原神）、`qx`（千星奇域，UIGF 4.2 起）、`sr`（崩坏：星穹铁道）、`zzz`（绝区零）。
+- `support` 按标准、版本、游戏填写。版本号保留小数点，不带 `v`。游戏代码为 `genshin`（原神）、`miliastra`（千星奇域，UIGF 4.2 起）、`sr`（崩坏：星穹铁道）、`zzz`（绝区零）。
 - `both` 表示支持导入和导出，`import` 和 `export` 分别表示仅导入、仅导出。不支持的游戏直接省略。历史资料缺失时可用 `unknown` 表示未知版本或方向。
 - 页面自动分类。支持 UIGF 4.0 及以上时，旧版 UIGF 和 SRGF 会合并到同一张抽卡卡片中。UIAF 单独展示。可选的 `color` 设置徽章颜色，默认为蓝色。
 

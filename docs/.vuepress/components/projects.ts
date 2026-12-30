@@ -2,7 +2,7 @@ import order from "../../../partnerships/order.json" with { type: "json" };
 
 type Language = "zh" | "en";
 type Localized = string | Record<Language, string>;
-type Game = "ys" | "qx" | "sr" | "zzz";
+type Game = "genshin" | "miliastra" | "sr" | "zzz";
 type Standard = "UIGF" | "UIAF" | "SRGF";
 type Direction = "both" | "import" | "export" | "unknown";
 type Versions = Record<string, Partial<Record<Game, Direction>>>;
@@ -67,8 +67,10 @@ function sortProjects(category: Category, projects: Project[]) {
 
 function gamesFor(standard: Standard, version: string): Game[] {
   if (standard === "SRGF") return ["sr"];
-  if (standard === "UIAF" || parseInt(version) < 4 || version === "unknown") return ["ys"];
-  return version === "4.0" || version === "4.1" ? ["ys", "sr", "zzz"] : ["ys", "qx", "sr", "zzz"];
+  if (standard === "UIAF" || parseInt(version) < 4 || version === "unknown") return ["genshin"];
+  return version === "4.0" || version === "4.1"
+    ? ["genshin", "sr", "zzz"]
+    : ["genshin", "miliastra", "sr", "zzz"];
 }
 
 export function compareVersions(a: string, b: string) {

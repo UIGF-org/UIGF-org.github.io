@@ -16,7 +16,7 @@
   "color": "orange",
   "support": {
     "UIAF": {
-      "1.1": { "ys": "export" }
+      "1.1": { "genshin": "export" }
     }
   }
 }

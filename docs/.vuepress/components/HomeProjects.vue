@@ -22,12 +22,12 @@ const visible = computed(() =>
 );
 const names = computed<Record<string, string>>(() =>
   props.zh
-    ? { ys: "原神", sr: "星穹铁道", zzz: "绝区零", qx: "千星奇域" }
+    ? { genshin: "原神", sr: "星穹铁道", zzz: "绝区零", miliastra: "千星奇域" }
     : {
-        ys: "Genshin Impact",
+        genshin: "Genshin Impact",
         sr: "Honkai: Star Rail",
         zzz: "Zenless Zone Zero",
-        qx: "Miliastra Wonderland",
+        miliastra: "Miliastra Wonderland",
       },
 );
 

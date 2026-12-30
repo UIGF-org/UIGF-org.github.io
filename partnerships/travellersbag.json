@@ -18,10 +18,10 @@
   "color": "orange",
   "support": {
     "UIGF": {
-      "4.0": { "ys": "both" }
+      "4.0": { "genshin": "both" }
     },
     "UIAF": {
-      "1.1": { "ys": "both" }
+      "1.1": { "genshin": "both" }
     }
   }
 }

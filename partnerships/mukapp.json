@@ -18,7 +18,7 @@
   "color": "green",
   "support": {
     "UIGF": {
-      "2.2": { "ys": "import" }
+      "2.2": { "genshin": "import" }
     }
   }
 }

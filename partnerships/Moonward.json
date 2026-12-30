@@ -18,10 +18,10 @@
   "color": "blue",
   "support": {
     "UIGF": {
-      "4.2": { "ys": "both", "qx": "both", "sr": "both", "zzz": "both" },
-      "4.1": { "ys": "both", "sr": "both", "zzz": "both" },
-      "4.0": { "ys": "both", "sr": "both", "zzz": "both" },
-      "3.0": { "ys": "both" }
+      "4.2": { "genshin": "both", "miliastra": "both", "sr": "both", "zzz": "both" },
+      "4.1": { "genshin": "both", "sr": "both", "zzz": "both" },
+      "4.0": { "genshin": "both", "sr": "both", "zzz": "both" },
+      "3.0": { "genshin": "both" }
     },
     "SRGF": {
       "1.0": { "sr": "both" }

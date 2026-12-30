@@ -18,15 +18,15 @@
   "color": "orange",
   "support": {
     "UIGF": {
-      "4.2": { "ys": "both", "qx": "both" },
-      "4.1": { "ys": "import" },
-      "4.0": { "ys": "import" },
-      "3.0": { "ys": "both" },
-      "2.4": { "ys": "import" },
-      "2.3": { "ys": "import" }
+      "4.2": { "genshin": "both", "miliastra": "both" },
+      "4.1": { "genshin": "import" },
+      "4.0": { "genshin": "import" },
+      "3.0": { "genshin": "both" },
+      "2.4": { "genshin": "import" },
+      "2.3": { "genshin": "import" }
     },
     "UIAF": {
-      "1.1": { "ys": "both" }
+      "1.1": { "genshin": "both" }
     }
   }
 }

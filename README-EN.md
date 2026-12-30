@@ -40,11 +40,11 @@ The homepage and project directory automatically load app data from [`partnershi
   "preview": "preview.webp",
   "support": {
     "UIGF": {
-      "4.2": { "ys": "both", "qx": "both" },
-      "4.1": { "ys": "import" }
+      "4.2": { "genshin": "both", "miliastra": "both" },
+      "4.1": { "genshin": "import" }
     },
     "UIAF": {
-      "1.1": { "ys": "both" }
+      "1.1": { "genshin": "both" }
     }
   }
 }
@@ -52,7 +52,7 @@ The homepage and project directory automatically load app data from [`partnershi
 
 - Provide a `name` and `desc` under both `info.zh` and `info.en`. Include at least one of `repo` and `website`.
 - Use filenames or full HTTPS URLs for `icon` and `preview`. You can localize `website` and `preview`, for example `"preview": { "zh": "zh.webp", "en": "en.webp" }`.
-- Group `support` by standard, version and game. Keep the decimal point and omit the `v` prefix. Game codes are `ys` (Genshin Impact), `qx` (Miliastra Wonderland, from UIGF 4.2), `sr` (Honkai: Star Rail) and `zzz` (Zenless Zone Zero).
+- Group `support` by standard, version and game. Keep the decimal point and omit the `v` prefix. Game codes are `genshin` (Genshin Impact), `miliastra` (Miliastra Wonderland, from UIGF 4.2), `sr` (Honkai: Star Rail) and `zzz` (Zenless Zone Zero).
 - Use `both` for import and export, `import` for import only and `export` for export only. Omit unsupported games. Use `unknown` only for missing versions or directions in historical records.
 - The site assigns categories automatically. For apps supporting UIGF 4.0 or later, older UIGF and SRGF versions appear on the same gacha card. UIAF gets a separate card. The optional `color` sets the badge color and defaults to blue.
 

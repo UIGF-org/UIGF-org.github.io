@@ -17,7 +17,7 @@
   "color": "blue",
   "support": {
     "UIGF": {
-      "4.1": { "ys": "both", "sr": "both", "zzz": "both" }
+      "4.1": { "genshin": "both", "sr": "both", "zzz": "both" }
     }
   }
 }

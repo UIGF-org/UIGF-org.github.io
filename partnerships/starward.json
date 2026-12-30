@@ -20,7 +20,7 @@
   "color": "blue",
   "support": {
     "UIGF": {
-      "2.3": { "ys": "export" }
+      "2.3": { "genshin": "export" }
     },
     "SRGF": {
       "1.0": { "sr": "export" }
