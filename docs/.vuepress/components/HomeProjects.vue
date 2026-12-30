@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, ref } from "vue";
-import { getProjects, type Project, type Support } from "./projects";
+import { compareVersions, getProjects, type Project, type Support } from "./projects";
 
 const props = defineProps<{ zh: boolean }>();
 const category = ref(0);
@@ -40,7 +40,7 @@ function summary(project: Project) {
   const latest = new Map<string, Support>();
   for (const item of versions) {
     const previous = latest.get(item.standard);
-    if (!previous || item.version.localeCompare(previous.version, "en", { numeric: true }) > 0)
+    if (!previous || compareVersions(item.version, previous.version) > 0)
       latest.set(item.standard, item);
   }
   // Show current standards first. Older formats remain in the expanded details.

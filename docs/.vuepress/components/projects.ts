@@ -71,10 +71,16 @@ function gamesFor(standard: Standard, version: string): Game[] {
   return version === "4.0" || version === "4.1" ? ["ys", "sr", "zzz"] : ["ys", "qx", "sr", "zzz"];
 }
 
+export function compareVersions(a: string, b: string) {
+  if (a === "unknown" || b === "unknown") {
+    if (a === b) return 0;
+    return a === "unknown" ? -1 : 1;
+  }
+  return a.localeCompare(b, "en", { numeric: true });
+}
+
 function addVersions(project: Project, standard: Standard, versions: Versions, color: string) {
-  const newestFirst = Object.keys(versions).sort((a, b) =>
-    b.localeCompare(a, "en", { numeric: true }),
-  );
+  const newestFirst = Object.keys(versions).sort((a, b) => compareVersions(b, a));
   for (const version of newestFirst) {
     const support = versions[version];
     const allGames = gamesFor(standard, version);
