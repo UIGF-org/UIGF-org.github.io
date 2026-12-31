@@ -5,3 +5,10 @@ allowBuilds:
 overrides:
   # Remove when Cheerio's selector dependencies support css-what 8.1+.
   'css-what@6': 8.1.0
+
+  # Allow Sass Embedded 2 until Vite and VuePress update their 1.x peer ranges.
+  'vite@8.4>sass-embedded:peer': ^1.70.0 || ^2.3.0
+  '@vuepress/plugin-sass-palette@2.0.0-rc.144>sass-embedded:peer': ^1.108.1 || ^2.3.0
+  'vuepress-theme-hope@2.0.0-rc.112>sass-embedded:peer': ^1.108.2 || ^2.3.0
+  'vuepress-plugin-components@2.0.0-rc.112>sass-embedded:peer': ^1.108.2 || ^2.3.0
+  'vuepress-plugin-md-enhance@2.0.0-rc.112>sass-embedded:peer': ^1.108.2 || ^2.3.0

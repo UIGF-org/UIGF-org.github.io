@@ -1,0 +1,21 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "合作项目排序 / Partner app order",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["gacha", "achievement", "legacy"],
+  "properties": {
+    "$schema": { "type": "string", "default": "./schema/order.json" },
+    "gacha": { "$ref": "#/definitions/ids" },
+    "achievement": { "$ref": "#/definitions/ids" },
+    "legacy": { "$ref": "#/definitions/ids" }
+  },
+  "definitions": {
+    "ids": {
+      "description": "按展示顺序填写项目 ID，未列出的项目排在末尾 / App IDs in display order. Unlisted apps appear last.",
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "$ref": "./project.json#/definitions/id" }
+    }
+  }
+}

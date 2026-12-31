@@ -3,3 +3,7 @@ declare module "*.vue" {
   const component: DefineComponent;
   export default component;
 }
+
+interface ImportMeta {
+  glob<T>(patterns: string[], options: { eager: true; import: "default" }): Record<string, T>;
+}

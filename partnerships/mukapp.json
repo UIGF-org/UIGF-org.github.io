@@ -1,0 +1,24 @@
+{
+  "id": "mukapp",
+  "$schema": "./schema/project.json",
+  "info": {
+    "zh": {
+      "name": "应急食品",
+      "desc": "安卓平台下的原神工具客户端"
+    },
+    "en": {
+      "name": "应急食品",
+      "desc": "安卓平台下的原神工具客户端"
+    }
+  },
+  "repo": "https://github.com/MUKAPP/MGenshinTool",
+  "website": "https://gtool.mukapp.top/",
+  "icon": "logo.png",
+  "preview": "preview.webp",
+  "color": "green",
+  "support": {
+    "UIGF": {
+      "2.2": { "genshin": "import" }
+    }
+  }
+}

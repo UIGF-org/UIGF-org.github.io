@@ -1,87 +1,39 @@
+<script setup lang="ts">
+import type { Support } from "./projects";
+
+defineProps<{ version: Support }>();
+
+const colors: Record<string, string> = {
+  white: "#abb2bf",
+  red: "#de6a73",
+  purple: "#c678dd",
+  blue: "#61afef",
+  green: "#98c379",
+  orange: "#d19a66",
+};
+</script>
+
 <template>
-  <div
-    v-if="!props.games"
-    :style="{ backgroundColor: getBgColor(props.bg) }"
-    :title="props.label"
-    class="proj-card-badge"
-  >
-    <slot></slot>
-  </div>
-  <div v-else>
-    <div :style="{ backgroundColor: getBgColor(props.bg) }" class="proj-game-badge">
-      <span>{{ props.label }}</span>
-      <div class="proj-games">
-        <div v-for="game in props.games" :key="game" class="proj-game">
-          <div v-if="game.endsWith('_')" class="proj-game-lock" />
-          <img :alt="game" :src="getGameIcon(game)" />
-        </div>
+  <div class="proj-game-badge" :style="{ backgroundColor: colors[version.color] }">
+    <span>{{ version.label }}</span>
+    <div class="proj-games">
+      <div v-for="game in version.allGames" :key="game" class="proj-game">
+        <div v-if="!version.games.includes(game)" class="proj-game-lock" />
+        <img :alt="game" :src="'/games/' + game + '.webp'" />
       </div>
     </div>
   </div>
 </template>
-<script lang="ts" setup>
-type PcbBgColor = "white" | "red" | "purple" | "blue" | "green" | "orange" | "unknown";
-type PcbGameType = "ys" | "ys_" | "sr" | "sr_" | "zzz" | "zzz_" | "qx" | "qx_";
-type PcbProps = {
-  bg: PcbBgColor;
-  label?: string;
-  games?: Array<PcbGameType>;
-};
 
-function getBgColor(bgColor: PcbBgColor): string {
-  switch (bgColor) {
-    case "white":
-      return "#abb2bf";
-    case "red":
-      return "#de6a73";
-    case "purple":
-      return "#c678dd";
-    case "blue":
-      return "#61afef";
-    case "green":
-      return "#98c379";
-    case "orange":
-      return "#d19a66";
-    default:
-      return "var(--vp-c-accent)";
-  }
-}
-
-function getGameIcon(gameType: PcbGameType): string {
-  if (gameType.startsWith("ys")) {
-    return "/games/ys.webp";
-  }
-  if (gameType.startsWith("sr")) {
-    return "/games/sr.webp";
-  }
-  if (gameType.startsWith("qx")) {
-    return "/games/qx.webp";
-  }
-  return "/games/zzz.webp";
-}
-
-const props = withDefaults(defineProps<PcbProps>(), { bg: "unknown" });
-</script>
 <style lang="css" scoped>
-.proj-card-badge,
 .proj-game-badge {
+  background-color: var(--vp-c-accent);
   display: flex;
   font-size: 12px;
   height: 28px;
-  transition:
-    background-color 0.3s,
-    color 0.3s;
   color: white;
   padding: 2px 6px;
   font-weight: bold;
-}
-
-.proj-card-badge {
-  align-items: center;
-  justify-content: center;
-}
-
-.proj-game-badge {
   align-items: center;
   justify-content: space-between;
   border-radius: 15px;

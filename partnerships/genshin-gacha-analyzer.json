@@ -1,0 +1,24 @@
+{
+  "id": "genshin-gacha-analyzer",
+  "$schema": "./schema/project.json",
+  "info": {
+    "zh": {
+      "name": "genshin-gacha-analyzer",
+      "desc": "genshin wish history analyzer"
+    },
+    "en": {
+      "name": "genshin-gacha-analyzer",
+      "desc": "genshin wish history analyzer"
+    }
+  },
+  "repo": "https://github.com/voderl/genshin-gacha-analyzer",
+  "website": "https://genshin.voderl.cn/",
+  "icon": "logo.jpg",
+  "preview": "https://s1.ax1x.com/2023/09/09/pP6x1eK.png",
+  "color": "green",
+  "support": {
+    "UIGF": {
+      "2.2": { "genshin": "import" }
+    }
+  }
+}

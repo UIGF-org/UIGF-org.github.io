@@ -1,0 +1,24 @@
+{
+  "id": "TheLatteHelper",
+  "$schema": "./schema/project.json",
+  "info": {
+    "zh": {
+      "name": "拿铁小助手",
+      "desc": "iPadOS / iOS / watchOS / macOS 专用的星穹铁道与原神小助手 // 原名「披萨小助手」"
+    },
+    "en": {
+      "name": "The Latte Helper",
+      "desc": "A companion app (for Genshin Impact & Star Rail) among Apple platforms. // Formerly “The Pizza Helper”."
+    }
+  },
+  "repo": "https://github.com/pizza-studio/PizzaHelperUnited",
+  "website": "https://apps.apple.com/app/id6757201427",
+  "icon": "TheLatteHelper-logo-clipped.png",
+  "preview": "TheLatteHelper-uigf-preview.png",
+  "color": "blue",
+  "support": {
+    "UIGF": {
+      "4.1": { "genshin": "both", "sr": "both" }
+    }
+  }
+}

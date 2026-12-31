@@ -1,0 +1,44 @@
+{
+  "$schema": "./schema/order.json",
+  "gacha": [
+    "TeyvatGuide",
+    "TheLatteHelper",
+    "NekoGame",
+    "Firefly",
+    "ZzzSignalSearchExport",
+    "Hollow",
+    "SRTools",
+    "ZenlessTools",
+    "ShufflePlay",
+    "StarRailToolkit",
+    "StarRailTools",
+    "travellersbag",
+    "HoyoBuddy",
+    "PaimonsNotebook",
+    "GenshinWizard",
+    "Moonward",
+    "GachaRecordsExport",
+    "genshin-wish-export",
+    "Aaru"
+  ],
+  "achievement": [
+    "Xunkong",
+    "cocogoat",
+    "Yae",
+    "TeyvatGuide",
+    "PaimonsNotebook",
+    "travellersbag",
+    "Aaru"
+  ],
+  "legacy": [
+    "Xunkong",
+    "genshin-gacha-analyzer",
+    "mukapp",
+    "YSHelper",
+    "genshin-gacha-export",
+    "starward",
+    "StarRailGachaExporter",
+    "SRCat",
+    "starwo"
+  ]
+}

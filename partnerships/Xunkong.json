@@ -1,0 +1,27 @@
+{
+  "id": "Xunkong",
+  "$schema": "./schema/project.json",
+  "info": {
+    "zh": {
+      "name": "寻空",
+      "desc": "记录旅途中发生的事"
+    },
+    "en": {
+      "name": "Xunkong",
+      "desc": "记录旅途中发生的事"
+    }
+  },
+  "repo": "https://github.com/xunkong/xunkong",
+  "website": "https://xunkong.cc/",
+  "icon": "logo.webp",
+  "preview": "https://file.xunkong.cc/static/repo/xunkong/YanfeiLawyer.webp",
+  "color": "red",
+  "support": {
+    "UIAF": {
+      "1.1": { "genshin": "both" }
+    },
+    "UIGF": {
+      "2.2": { "genshin": "both" }
+    }
+  }
+}

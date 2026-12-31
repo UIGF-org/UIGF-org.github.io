@@ -1,0 +1,24 @@
+{
+  "id": "SRCat",
+  "$schema": "./schema/project.json",
+  "info": {
+    "zh": {
+      "name": "SRCat",
+      "desc": "崩坏：星穹铁道 - 工具箱 / 愿此行，有猫猫一直相伴"
+    },
+    "en": {
+      "name": "SRCat",
+      "desc": "Honkai: Star Rail Toolbox / May the kitties accompany all the way along."
+    }
+  },
+  "repo": "https://github.com/BoxCatTeam/SRCat",
+  "website": "https://srcat.boxcat.org/",
+  "icon": "logo.png",
+  "preview": "https://raw.githubusercontent.com/BoxCatTeam/SRCat/master/github-assets/images/3.png",
+  "color": "red",
+  "support": {
+    "SRGF": {
+      "1.0": { "sr": "export" }
+    }
+  }
+}

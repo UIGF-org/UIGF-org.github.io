@@ -2,7 +2,6 @@
 import { computed } from "vue";
 import { usePageLang } from "vuepress/client";
 import HomeProjects from "./HomeProjects.vue";
-import { readProjects } from "./homeProjects";
 
 const lang = usePageLang();
 const zh = computed(() => lang.value === "zh-CN");
@@ -53,12 +52,7 @@ const base = computed(() => (zh.value ? "/zh/" : "/en/"));
         </a>
       </div>
     </div>
-    <HomeProjects
-      :zh="zh"
-      :gacha="readProjects($slots.gacha)"
-      :achievements="readProjects($slots.achievements)"
-      :legacy="readProjects($slots.legacy, true)"
-    />
+    <HomeProjects :zh="zh" />
     <div class="hosting">
       <a href="https://www.netlify.com/" target="_blank" rel="noopener noreferrer">
         {{ zh ? "由 Netlify 提供托管服务" : "Hosted by Netlify" }}
