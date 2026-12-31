@@ -1,0 +1,24 @@
+{
+  "id": "genshin-wish-export",
+  "$schema": "./schema/project.json",
+  "info": {
+    "zh": {
+      "name": "genshin wish export",
+      "desc": "Easily export the Genshin Impact wish record"
+    },
+    "en": {
+      "name": "genshin wish export",
+      "desc": "Easily export the Genshin Impact wish record"
+    }
+  },
+  "repo": "https://github.com/biuuu/genshin-wish-export",
+  "icon": "logo.png",
+  "preview": "https://img.alicdn.com/imgextra/i3/1797064093/O1CN018VkZBw1g6dvTMaX9W_!!1797064093.png",
+  "color": "blue",
+  "support": {
+    "UIGF": {
+      "4.1": { "genshin": "both" },
+      "3.0": { "genshin": "both" }
+    }
+  }
+}

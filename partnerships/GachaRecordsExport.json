@@ -1,0 +1,23 @@
+{
+  "id": "GachaRecordsExport",
+  "$schema": "./schema/project.json",
+  "info": {
+    "zh": {
+      "name": "Gacha Records Export",
+      "desc": "一个小工具来记录抽卡历史"
+    },
+    "en": {
+      "name": "Gacha Records Export",
+      "desc": "A tool to help record gacha history"
+    }
+  },
+  "repo": "https://github.com/asphyxiaxx/gacha-records-export",
+  "icon": "logo.png",
+  "preview": "preview.png",
+  "color": "blue",
+  "support": {
+    "UIGF": {
+      "4.1": { "genshin": "both", "sr": "both", "zzz": "both" }
+    }
+  }
+}

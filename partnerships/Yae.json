@@ -1,0 +1,22 @@
+{
+  "id": "Yae",
+  "$schema": "./schema/project.json",
+  "info": {
+    "zh": {
+      "name": "Yae",
+      "desc": "更快、更准的原神成就导出工具"
+    },
+    "en": {
+      "name": "Yae",
+      "desc": "更快、更准的原神成就导出工具"
+    }
+  },
+  "repo": "https://github.com/HolographicHat/Yae",
+  "icon": "logo.ico",
+  "color": "orange",
+  "support": {
+    "UIAF": {
+      "1.1": { "genshin": "export" }
+    }
+  }
+}

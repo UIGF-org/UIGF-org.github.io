@@ -1,0 +1,23 @@
+{
+  "id": "Hollow",
+  "$schema": "./schema/project.json",
+  "info": {
+    "zh": {
+      "name": "Hollow",
+      "desc": "绝区零工具箱"
+    },
+    "en": {
+      "name": "Hollow",
+      "desc": "Zenless Zone Zero Toolbox"
+    }
+  },
+  "repo": "https://github.com/AuroraZiling/Hollow",
+  "icon": "icon.png",
+  "preview": "home.webp",
+  "color": "green",
+  "support": {
+    "UIGF": {
+      "4.0": { "zzz": "both" }
+    }
+  }
+}

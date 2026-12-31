@@ -1,0 +1,26 @@
+{
+  "id": "StarRailTools",
+  "$schema": "./schema/project.json",
+  "info": {
+    "zh": {
+      "name": "StarRailTools",
+      "desc": "星穹铁道跃迁记录统计工具"
+    },
+    "en": {
+      "name": "StarRailTools",
+      "desc": "Star Rail Gacha Statistics Tool"
+    }
+  },
+  "repo": "https://github.com/woicc/star-rail-tools",
+  "icon": "logo.ico",
+  "preview": "https://raw.githubusercontent.com/woicc/star-rail-tools/main/docs/image/cover.png",
+  "color": "orange",
+  "support": {
+    "UIGF": {
+      "4.0": { "sr": "both" }
+    },
+    "SRGF": {
+      "1.0": { "sr": "both" }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "ShufflePlay",
+  "$schema": "./schema/project.json",
+  "info": {
+    "zh": {
+      "name": "ShufflePlay",
+      "desc": "又一个绝区零第三方游戏工具"
+    },
+    "en": {
+      "name": "ShufflePlay",
+      "desc": "又一个绝区零第三方游戏工具"
+    }
+  },
+  "repo": "https://github.com/BTMuli/ShufflePlay",
+  "website": "https://apps.microsoft.com/detail/9n6vc24jx0jq",
+  "icon": "logo.png",
+  "preview": "preview.png",
+  "color": "white",
+  "support": {
+    "UIGF": {
+      "4.0": { "zzz": "both" }
+    }
+  }
+}

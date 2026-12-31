@@ -2,80 +2,78 @@
   <div class="proj-card-dev">
     <div class="proj-card-bg">
       <div class="proj-card-extra">
-        <i class="iconfont icon-github" v-if="props.repo" @click="toRepo" :title="props.repo" />
-        <i class="iconfont icon-link" v-if="props.site" @click="toSite" :title="props.site" />
+        <i
+          class="iconfont icon-github"
+          v-if="project.repo"
+          @click="openLink(project.repo)"
+          :title="project.repo"
+        />
+        <i
+          class="iconfont icon-link"
+          v-if="project.site"
+          @click="openLink(project.site)"
+          :title="project.site"
+        />
       </div>
-      <img v-if="props.bg && !previewFailed" :src="props.bg" alt="" @error="previewFailed = true" />
+      <img
+        v-if="project.bg && !previewFailed"
+        :src="project.bg"
+        alt=""
+        @error="previewFailed = true"
+      />
       <div v-else class="proj-card-placeholder" aria-hidden="true">
-        <img :src="props.icon" alt="" />
-        {{ props.title }}
+        <img :src="project.icon" alt="" />
+        {{ project.title }}
       </div>
     </div>
     <div class="proj-card-content">
       <div class="proj-card-main">
-        <img :src="props.icon" alt="icon" />
+        <img :src="project.icon" alt="icon" />
         <div class="proj-card-info">
-          <div class="proj-card-title" :title="props.title" @click="toProj()">
-            {{ props.title }}
+          <div
+            class="proj-card-title"
+            :title="project.title"
+            @click="openLink(project.site || project.repo)"
+          >
+            {{ project.title }}
           </div>
-          <div class="proj-card-desc" :title="props.desc">{{ props.desc }}</div>
+          <div class="proj-card-desc" :title="project.desc">{{ project.desc }}</div>
         </div>
       </div>
-      <div v-if="props.import" class="proj-card-badge-box">
-        <div class="proj-card-badge-title">{{ getImportTitle() }}</div>
-        <div class="proj-card-badges">
-          <slot name="import"></slot>
+      <template v-for="{ title, versions } in rows" :key="title">
+        <div v-if="versions.length" class="proj-card-badge-box">
+          <div v-if="title" class="proj-card-badge-title">{{ title }}</div>
+          <div class="proj-card-badges">
+            <ProjCardBadge v-for="version in versions" :key="version.label" :version="version" />
+          </div>
         </div>
-      </div>
-      <div v-if="props.export" class="proj-card-badge-box">
-        <div class="proj-card-badge-title">{{ getExportTitle() }}</div>
-        <div class="proj-card-badges">
-          <slot name="export"></slot>
-        </div>
-      </div>
-      <div class="proj-card-badges" v-if="!props.export && !props.import">
-        <slot></slot>
-      </div>
+      </template>
     </div>
   </div>
 </template>
 <script lang="ts" setup>
-import { ref } from "vue";
+import { computed, ref, watch } from "vue";
 import { usePageLang } from "vuepress/client";
+import ProjCardBadge from "./ProjCardBadge.vue";
+import type { Project } from "./projects";
 
-interface ProjCardDevProps {
-  bg?: string;
-  icon: string;
-  title: string;
-  desc: string;
-  repo?: string;
-  site?: string;
-  import?: true;
-  export?: true;
-}
-
-const props = defineProps<ProjCardDevProps>();
+const { project } = defineProps<{ project: Project }>();
 const previewFailed = ref(false);
+watch(
+  () => project.bg,
+  () => {
+    previewFailed.value = false;
+  },
+);
 const lang = usePageLang();
+const rows = computed(() => [
+  { title: lang.value === "zh-CN" ? "导入支持：" : "Supported Import:", versions: project.imports },
+  { title: lang.value === "zh-CN" ? "导出支持：" : "Supported Export:", versions: project.exports },
+  { title: "", versions: project.unspecified },
+]);
 
-function getImportTitle() {
-  return lang.value === "zh-CN" ? "导入支持：" : "Supported Import:";
-}
-
-function getExportTitle() {
-  return lang.value === "zh-CN" ? "导出支持：" : "Supported Export:";
-}
-
-function toRepo() {
-  window.open(props.repo, "_blank");
-}
-
-function toSite() {
-  window.open(props.site, "_blank");
-}
-
-function toProj() {
-  window.open(props.site || props.repo, "_blank");
+function openLink(url?: string) {
+  if (url) window.open(url, "_blank", "noopener,noreferrer");
 }
 </script>
 <style lang="css" scoped>

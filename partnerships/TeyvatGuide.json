@@ -1,0 +1,32 @@
+{
+  "id": "TeyvatGuide",
+  "$schema": "./schema/project.json",
+  "info": {
+    "zh": {
+      "name": "提瓦特指南",
+      "desc": "Game Tool for Genshin Impact Player"
+    },
+    "en": {
+      "name": "Teyvat Guide",
+      "desc": "Game Tool for Genshin Impact Player"
+    }
+  },
+  "repo": "https://github.com/BTMuli/TeyvatGuide",
+  "website": "https://apps.microsoft.com/detail/9NLBNNNBNSJN",
+  "icon": "logo.png",
+  "preview": "AppPreview.png",
+  "color": "orange",
+  "support": {
+    "UIGF": {
+      "4.2": { "genshin": "both", "miliastra": "both" },
+      "4.1": { "genshin": "import" },
+      "4.0": { "genshin": "import" },
+      "3.0": { "genshin": "both" },
+      "2.4": { "genshin": "import" },
+      "2.3": { "genshin": "import" }
+    },
+    "UIAF": {
+      "1.1": { "genshin": "both" }
+    }
+  }
+}

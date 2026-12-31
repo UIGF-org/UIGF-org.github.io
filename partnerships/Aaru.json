@@ -1,0 +1,31 @@
+{
+  "id": "Aaru",
+  "$schema": "./schema/project.json",
+  "info": {
+    "zh": {
+      "name": "Aaru",
+      "desc": "适用于 Windows 的非官方《原神》工具：祈愿记录与保底、实时 DPS、游戏内悬浮窗"
+    },
+    "en": {
+      "name": "Aaru",
+      "desc": "An unofficial Genshin Impact companion for Windows: wish history and pity, live DPS, in-game overlay"
+    }
+  },
+  "repo": "https://github.com/JiveOff/aaru",
+  "icon": "logo.png",
+  "preview": "preview.png",
+  "color": "orange",
+  "support": {
+    "UIGF": {
+      "4.2": { "genshin": "both" },
+      "4.1": { "genshin": "import" },
+      "4.0": { "genshin": "import" },
+      "3.0": { "genshin": "import" },
+      "2.4": { "genshin": "import" },
+      "2.3": { "genshin": "import" }
+    },
+    "UIAF": {
+      "1.1": { "genshin": "export" }
+    }
+  }
+}

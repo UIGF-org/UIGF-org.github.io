@@ -1,0 +1,23 @@
+{
+  "id": "StarRailGachaExporter",
+  "$schema": "./schema/project.json",
+  "info": {
+    "zh": {
+      "name": "StarRail Gacha Exporter",
+      "desc": "一个快捷简便的崩坏：星穹铁道抽卡导出工具"
+    },
+    "en": {
+      "name": "StarRail Gacha Exporter",
+      "desc": "A Quick and Easy Honkai: Star Rail Gacha export tool"
+    }
+  },
+  "repo": "https://github.com/DancingSnow0517/StarRail-gacha",
+  "icon": "logo.png",
+  "preview": "https://raw.githubusercontent.com/DancingSnow0517/StarRail-gacha/master/imgs/1.png",
+  "color": "white",
+  "support": {
+    "SRGF": {
+      "1.0": { "sr": "export" }
+    }
+  }
+}

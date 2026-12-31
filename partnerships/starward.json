@@ -1,0 +1,29 @@
+{
+  "id": "starward",
+  "$schema": "./schema/project.json",
+  "info": {
+    "zh": {
+      "name": "Starward",
+      "desc": "米家游戏启动器"
+    },
+    "en": {
+      "name": "Starward",
+      "desc": "Game Launcher for miHoYo"
+    }
+  },
+  "repo": "https://github.com/Scighost/Starward",
+  "icon": "logo.ico",
+  "preview": {
+    "zh": "https://starward.scighost.com/resource/img/uigf/uigf_zh.webp",
+    "en": "https://starward.scighost.com/resource/img/uigf/uigf_en.webp"
+  },
+  "color": "blue",
+  "support": {
+    "UIGF": {
+      "2.3": { "genshin": "export" }
+    },
+    "SRGF": {
+      "1.0": { "sr": "export" }
+    }
+  }
+}
