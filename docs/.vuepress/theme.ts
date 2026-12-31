@@ -1,6 +1,7 @@
 import { hopeTheme } from "vuepress-theme-hope";
 import { enNavbar, zhNavbar } from "./navbar/index.js";
 import { enSidebar, zhSidebar } from "./sidebar/index.js";
+import { apiCollectionRedirects } from "./apiCollectionRedirects.js";
 
 export default hopeTheme({
   hostname: "https://uigf.org",
@@ -96,6 +97,9 @@ export default hopeTheme({
       defaultLocale: "/en/",
       defaultBehavior: "defaultLocale",
       autoLocale: true,
+      // The API collection is a read-only submodule. Keep its legacy and
+      // malformed links reachable until the upstream markdown is corrected.
+      config: apiCollectionRedirects,
       localeConfig: {
         "/en/": ["en-US", "en-GB", "en"],
         "/zh/": ["zh-CN", "zh-TW", "zh"],
